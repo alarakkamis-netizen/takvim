@@ -91,7 +91,8 @@ function strip(){
   (meS?'<span class="aa-st__m aa-st__x">'+meS+'</span>':'')+
   '<a href="/astroloji-takvimi">Gökyüzü Takvimi →</a></div>';
  var hd=document.querySelector('#header')||document.querySelector('header');
- if(hd&&hd.parentNode) hd.parentNode.insertBefore(el,hd); else document.body.insertBefore(el,document.body.firstChild);
+ if(hd) hd.insertBefore(el,hd.firstChild); else document.body.insertBefore(el,document.body.firstChild);
+ setTimeout(function(){try{window.dispatchEvent(new Event('resize'));}catch(e){}},50);
 }
 strip();
 if(path!=='/'&&path!=='/home') return;
