@@ -1,0 +1,165 @@
+<!--aa-retro:start--><script>
+(function(){
+if(location.pathname.replace(/\/$/,'')!=='/2027-retrolari')return;
+var css='\
+.aa-rt{font-family:"PT Serif",Georgia,serif;color:#1d231c;background:#fff;line-height:1.5}\
+.aa-rt *{box-sizing:border-box}.aa-rt h1,.aa-rt h2,.aa-rt h3{font-family:Marcellus,serif;font-weight:400;margin:0;letter-spacing:0}\
+.aa-rt p{margin:0}.aa-rt a{color:#951414}.aa-rt ul{margin:0}\
+.aa-rt .w{max-width:1120px;margin:0 auto}\
+.aa-rt .hero{background:#4a1416;color:#fff;padding:72px 24px 64px}\
+.aa-rt .hero .w{display:flex;flex-direction:column;gap:16px}\
+.aa-rt .kick{font-size:13px;letter-spacing:.14em;color:#f0d9cf}\
+.aa-rt .hero h1{font-size:58px;line-height:1.05;color:#fff}\
+.aa-rt .hero .l{font-size:18px;line-height:1.6;color:#f0e6e0;max-width:700px}\
+.aa-rt .nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}\
+.aa-rt .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #b98a85;color:#fff!important;text-decoration:none!important;font-size:15px}\
+.aa-rt .nav a.p{background:#fff;color:#4a1416!important;border-color:#fff}\
+.aa-rt .now{max-width:1120px;margin:-28px auto 0;background:#fff;border:1px solid #e4e1da;border-radius:16px;box-shadow:0 6px 24px rgba(74,20,22,.08);padding:20px 24px;display:flex;flex-wrap:wrap;gap:18px 36px;align-items:center;position:relative}\
+.aa-rt .now .c{display:flex;flex-direction:column;gap:2px}\
+.aa-rt .lab{font-size:12px;letter-spacing:.12em;color:#6b6f69}\
+.aa-rt .now .big{font-family:Marcellus,serif;font-size:22px;color:#4a1416}\
+.aa-rt .now b{font-family:Marcellus,serif;font-size:22px;font-weight:400;color:#951414}\
+.aa-rt .sec{padding:48px 24px 16px;scroll-margin-top:var(--hh,0)}.aa-rt .sec>.w{display:flex;flex-direction:column;gap:18px}\
+.aa-rt .sec h2{font-size:34px}\
+.aa-rt .exp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}\
+.aa-rt .exp>div{background:#f7f4ef;border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.6}\
+.aa-rt .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px}\
+.aa-rt .leg{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:#4b4f49;align-items:center}\
+.aa-rt .leg span{display:flex;gap:6px;align-items:center}\
+.aa-rt .sw{width:18px;height:10px;border-radius:3px;display:inline-block}\
+.aa-rt .tl{overflow-x:auto;border:1px solid #e4e1da;border-radius:14px}\
+.aa-rt .tli{min-width:760px;padding:30px 20px 22px;display:flex;flex-direction:column;gap:10px}\
+.aa-rt .tr{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center}\
+.aa-rt .mo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:12px;color:#6b6f69}.aa-rt .mo span{border-left:1px solid #e4e1da;padding-left:4px}\
+.aa-rt .pn{font-size:15px;display:flex;gap:8px;align-items:center}.aa-rt .gl{font-size:18px;color:#951414;width:18px;text-align:center;font-family:"Segoe UI Symbol","Apple Symbols",serif}\
+.aa-rt .trk{position:relative;height:26px;background:#f7f4ef;border-radius:6px}\
+.aa-rt .bar{position:absolute;top:5px;bottom:5px;border-radius:5px;background:#951414}.aa-rt .bar.sh{top:0;bottom:0;background:#ecd6d2}\
+.aa-rt button.bar{padding:0;border:0;cursor:pointer;top:3px;bottom:3px}.aa-rt button.bar[aria-pressed=true]{box-shadow:0 0 0 2px #1d231c}\
+.aa-rt .dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#1d231c;border:2px solid #fff}\
+.aa-rt .rows{position:relative;display:flex;flex-direction:column;gap:10px}\
+.aa-rt .today{position:absolute;top:-6px;bottom:-6px;width:2px;background:#2f5d3a;pointer-events:none}\
+.aa-rt .today span{position:absolute;top:-22px;left:6px;white-space:nowrap;font-size:12px;color:#2f5d3a;background:#fff;padding:0 4px}\
+.aa-rt .note{font-size:14px;color:#4b4f49}\
+.aa-rt .tabs{display:flex;flex-wrap:wrap;gap:10px}\
+.aa-rt .tab{cursor:pointer;text-align:left;min-height:64px;padding:10px 18px;border-radius:12px;font:inherit;background:#fff;color:#1d231c;border:1px solid #d9d4ca}\
+.aa-rt .tab[aria-selected=true]{background:#4a1416;color:#fff;border-color:#4a1416}\
+.aa-rt .tab .k{display:block;font-size:12px;letter-spacing:.1em}.aa-rt .tab .t{display:flex;gap:10px;align-items:baseline;font-family:Marcellus,serif;font-size:20px}\
+.aa-rt .tab:focus-visible,.aa-rt a:focus-visible,.aa-rt button.bar:focus-visible,.aa-rt select:focus-visible{outline:2px solid #951414;outline-offset:2px}\
+.aa-rt .pan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start;border-top:1px solid #e4e1da;padding-top:28px}\
+.aa-rt .col{display:flex;flex-direction:column;gap:18px}\
+.aa-rt .dl{background:#f7f4ef;border-radius:14px;padding:8px 22px}\
+.aa-rt .dl div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e4e1da;font-size:15px}.aa-rt .dl div:last-child{border-bottom:0}\
+.aa-rt .dl div span:first-child{color:#4b4f49}.aa-rt .dl div span:last-child{text-align:right}\
+.aa-rt .cal{display:flex;flex-direction:column;gap:10px}.aa-rt .cal .bt{display:flex;flex-wrap:wrap;gap:10px}\
+.aa-rt .pill{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;text-decoration:none!important;font-size:15px;border:1px solid #951414;color:#951414!important}\
+.aa-rt .pill.p{background:#951414;color:#fff!important}\
+.aa-rt .txt{font-size:17px;line-height:1.75}\
+.aa-rt .gb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}\
+.aa-rt .gb>div{border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}\
+.aa-rt .gb h3{font-size:20px}.aa-rt .gb ul{padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}\
+.aa-rt .asc{background:#fbf6f4;border:1px solid #ecd6d2;border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.6}\
+.aa-rt .asc h3{font-size:20px}.aa-rt .asc label{display:flex;gap:8px;align-items:center}\
+.aa-rt select{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid #d9d4ca;font:inherit;font-size:15px;background:#fff;color:#1d231c}\
+.aa-rt .dis{background:#f7f4ef;padding:56px 24px;margin-top:40px;scroll-margin-top:var(--hh,0)}.aa-rt .dis>.w{display:flex;flex-direction:column;gap:22px}\
+.aa-rt .og{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}\
+.aa-rt .og article{background:#fff;border:1px solid #e4e1da;border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:8px}\
+.aa-rt .og h3{font-size:24px}.aa-rt .og .rg{font-size:15px;color:#951414}.aa-rt .og p{font-size:15px;line-height:1.65}\
+.aa-rt .faq>div{max-width:860px}.aa-rt details{border-bottom:1px solid #e4e1da;padding:14px 0}\
+.aa-rt summary{cursor:pointer;font-family:Marcellus,serif;font-size:20px}.aa-rt details p{margin-top:10px;font-size:16px;line-height:1.7}\
+.aa-rt .news{padding:24px 24px 88px}.aa-rt .news .w{background:#4a1416;color:#fff;border-radius:18px;padding:36px 32px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}\
+.aa-rt .news h2{font-size:28px;color:#fff}.aa-rt .news p{color:#f0e6e0;font-size:16px;line-height:1.6}\
+.aa-rt .news iframe{width:100%;max-width:480px;height:150px;border:0;background:#fff;border-radius:12px}\
+@media (max-width:900px){.aa-rt .exp,.aa-rt .pan,.aa-rt .gb{grid-template-columns:1fr}}\
+@media (max-width:640px){.aa-rt .hero{padding:48px 20px 52px}.aa-rt .hero h1{font-size:40px}.aa-rt .sec{padding:36px 20px 12px}.aa-rt .sec h2{font-size:28px}.aa-rt .now{margin:-24px 16px 0}.aa-rt .tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.aa-rt .tab{flex:0 0 auto}.aa-rt .news .w{padding:28px 20px}}\
+body.aa-rt-ready main section.page-section{display:none!important}';
+var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+function T(s){return new Date(s+':00+03:00').getTime();}
+function G(c){return c+'︎';}
+var SIGNS=['Koç','Boğa','İkizler','Yengeç','Aslan','Başak','Terazi','Akrep','Yay','Oğlak','Kova','Balık'];
+var HOUSE=['beden, kimlik, kişisel yön','para, kaynaklar, değerler','yakın çevre, kardeşler, yazışmalar, kısa yolculuklar','ev, aile, kökler','çocuklar, yaratıcılık, keyif','günlük işler, rutinler, sağlık düzeni','ilişkiler, ortaklıklar, anlaşmalar','ortak kaynaklar, borçlar, derin konular','uzak yolculuklar, eğitim, inançlar','kariyer, toplumsal konum','arkadaşlar, gruplar, umutlar','geri planda kalanlar, yalnızlık, iç dünya'];
+var ICS='https://alarakkamis-netizen.github.io/takvim/merkur-retrosu-2027-';
+var R=[
+ {k:'1 · ŞUBAT–MART',g:G('♓')+' → '+G('♒'),t:'Balık → Kova',s1:11,s2:10,pre:'2027-01-25T21:57',sr:'2027-02-09T20:36',sd:'2027-03-03T15:32',post:'2027-03-23T17:58',b:[40,62],
+  d:[['Gölge başlangıcı','25 Ocak, 21:57 · Kova 20°55′'],['Durağan günler','7–9 Şubat'],['Retro başlangıcı','9 Şubat, 20:36 · Balık 5°59′'],['Retro hareketle Kova\'ya geçiş','18 Şubat, 15:15'],['Direkt hareketine dönüyor (retro bitişi)','3 Mart, 15:32 · Kova 20°55′'],['Yeniden Balık\'a geçiş','18 Mart, 13:01'],['Gölge bitişi','23 Mart, 17:58 · Balık 5°59′']],
+  x:'Balık\'ta Merkür sezgiyle, imgelerle ve sınırları belirsiz düşüncelerle çalışır; retro hareketi sırasında bu sınırları netleştirmemiz istenebilir. Duyduğumuz şeyin gerçekten söylenen mi, yoksa bizim tamamladığımız mı olduğunu sormak iyi bir başlangıç. Kova\'ya döndüğünde ise gözden geçirme sırası planlara, gruplara ve ortak kararlara geçiyor. Yarım kalan projeleri toparlamak, eski bir fikri yeni bilgiyle tartmak için verimli bir dönem; yeni bir başlangıcı ise aceleye getirmemek yerinde olur.',
+  good:['Yarım kalmış yaratıcı işlere, yazılara, notlara geri dönmek','Rüyaları, sezgileri ve iç sesi kayda geçirmek; günlük tutmak','Grup, ekip ve topluluk planlarını gözden geçirmek','Eski bir fikri ya da projeyi yeni bilgilerle yeniden değerlendirmek','Dijital düzen: dosyaları, yedekleri, şifreleri toparlamak'],
+  bad:['Belirsiz, yarım söylenmiş mesajları kendi tahminlerimizle tamamlamak','Duygusal bir anda verilen sözler ve kararlar','Teknoloji, yazılım güncellemeleri ve grup yazışmalarında karışıklık','Kontrol edilmemiş bilgiyi paylaşmak ya da aktarmak']},
+ {k:'2 · HAZİRAN–TEMMUZ',g:G('♋')+' → '+G('♊'),t:'Yengeç → İkizler',s1:3,s2:2,pre:'2027-05-26T09:03',sr:'2027-06-10T21:15',sd:'2027-07-04T22:39',post:'2027-07-19T11:42',b:[161,185],
+  d:[['Gölge başlangıcı','26 Mayıs, 09:03 · İkizler 27°28′'],['Durağan günler','8–10 Haziran'],['Retro başlangıcı','10 Haziran, 21:15 · Yengeç 6°22′'],['Retro hareketle İkizler\'e geçiş','26 Haziran, 10:19'],['Direkt hareketine dönüyor (retro bitişi)','4 Temmuz, 22:39 · İkizler 27°28′'],['Yeniden Yengeç\'e geçiş','12 Temmuz, 16:48'],['Gölge bitişi','19 Temmuz, 11:42 · Yengeç 6°22′']],
+  x:'Yengeç\'teki Merkür konuşmalarımızı duygularla ve geçmişle örer; retro bizi aile, ev ve eski anılar etrafındaki konuşmalara geri götürebilir. Söylenemeyenleri söylemek için bir fırsat olabilir, ama anı ile bugünün gerçeğini ayırmaya özen gösterelim. Merkür kendi burcu İkizler\'e döndüğünde yazışmalar, sözleşmeler, yolculuk planları ve bilgi akışı yeniden gözden geçirilmeye açılıyor. Kontrol etmek, teyit etmek ve yanlış anlaşılmaları düzeltmek için iyi bir zaman.',
+  good:['Aileyle ve yakınlarla yarım kalmış konuşmaları tamamlamak','Ev düzeni, eski eşyalar, arşivler, fotoğraflar','Sözleşmeleri, belgeleri ve yazışmaları yeniden okumak','Eski bağlantılarla, uzun zamandır görüşmediğimiz insanlarla temas','Öğrenilmiş ama pekişmemiş bir bilgiyi tekrar etmek'],
+  bad:['Geçmişi bugünün gerçeği gibi okumak; eski kırgınlıkları büyütmek','Yolculuklarda tarih, saat, bilet ve rezervasyon ayrıntıları','Aceleyle gönderilen mesajlar ve e-postalar','Söylentiler ve doğrulanmamış haberler']},
+ {k:'3 · EKİM',g:G('♏')+' → '+G('♎'),t:'Akrep → Terazi',s1:7,s2:6,pre:'2027-09-17T10:28',sr:'2027-10-07T17:37',sd:'2027-10-28T17:10',post:'2027-11-13T12:54',b:[280,301],
+  d:[['Gölge başlangıcı','17 Eylül, 10:28 · Terazi 19°19′'],['Durağan günler','5–7 Ekim'],['Retro başlangıcı','7 Ekim, 17:37 · Akrep 4°56′'],['Retro hareketle Terazi\'ye geçiş','16 Ekim, 10:36'],['Direkt hareketine dönüyor (retro bitişi)','28 Ekim, 17:10 · Terazi 19°19′'],['Yeniden Akrep\'e geçiş','10 Kasım, 03:26'],['Gölge bitişi','13 Kasım, 12:54 · Akrep 4°56′']],
+  x:'Akrep\'te Merkür yüzeyle yetinmez, "neden" sorusunun peşine düşer. Retro sırasında gizli kalmış konular, şüpheyle alınmış kararlar yeniden önümüze gelebilir. Ama şüphe tek başına kanıt değildir; sezgiyle bilgiyi birbirinden ayırmak gerekir. Terazi\'ye döndüğünde gözden geçirme ilişkilere, anlaşmalara ve dengelere kayıyor: verilen sözler, ortaklıklar, karşılıklı beklentiler. Hemen sonuca varmadan, karşı tarafı da dinleyerek ilerlemek bu retronun en iyi kullanımı.',
+  good:['Derin araştırma, eski kayıtlara ve kaynaklara dönmek','Ortak finansları, borç-alacak ve paylaşılan kaynakları gözden geçirmek','İlişkilerdeki ve ortaklıklardaki anlaşmaları yeniden konuşmak','Ertelenmiş zor bir konuşmayı sakin bir dille açmak','Bir kararı vermeden önce her iki tarafı da dinlemek'],
+  bad:['Şüpheyi kanıt saymak; sezgiyle bilgiyi karıştırmak','Gizli bilgiyi, sırları aceleyle paylaşmak','Ortaklık ve anlaşma metinlerini okumadan imzalamak','Karşı tarafı dinlemeden varılan sonuçlar']}
+];
+var PER=[['Merkür','2026-10-24T10:12','2026-11-13T18:53'],['Merkür','2027-02-09T20:36','2027-03-03T15:32'],['Merkür','2027-06-10T21:15','2027-07-04T22:39'],['Merkür','2027-10-07T17:37','2027-10-28T17:10'],['Mars','2027-01-10T15:59','2027-04-01T17:08'],['Jüpiter','2026-12-13T03:56','2027-04-13T05:11'],['Satürn','2026-07-26T22:56','2026-12-11T02:31'],['Satürn','2027-08-09T21:05','2027-12-24T05:47'],['Uranüs','2026-09-10T21:27','2027-02-08T15:29'],['Uranüs','2027-09-15T12:09','2028-02-13T02:49'],['Neptün','2026-07-07T13:54','2026-12-13T01:17'],['Neptün','2027-07-10T01:41','2027-12-15T12:06'],['Plüton','2027-05-08T15:54','2027-10-18T06:52']];
+var MS=[{pre:'2026-10-05T00:00',sr:'2026-10-24T10:12',sd:'2026-11-13T18:53',post:'2026-11-30T23:59'}].concat(R);
+var ROWS=[['Merkür',G('☿'),[[25,82,'Gölge 25 Ocak – 23 Mart',1],[146,200,'Gölge 26 Mayıs – 19 Temmuz',1],[260,317,'Gölge 17 Eylül – 13 Kasım',1]]],['Mars',G('♂'),[[10,91,'10 Ocak – 1 Nisan']]],['Jüpiter',G('♃'),[[1,103,'13 Aralık 2026 – 13 Nisan']]],['Satürn',G('♄'),[[221,358,'9 Ağustos – 24 Aralık']]],['Uranüs',G('♅'),[[1,39,'10 Eylül 2026 – 8 Şubat'],[258,365,'15 Eylül – 13 Şubat 2028']]],['Neptün',G('♆'),[[191,349,'10 Temmuz – 15 Aralık']]],['Plüton',G('♇'),[[128,291,'8 Mayıs – 18 Ekim']]]];
+var OUT=[['Mars','Başak → Aslan','10 Ocak – 1 Nisan 2027 · Başak 10°26′ → Aslan 20°56′','Yorum bölümü yakında.'],['Jüpiter','Aslan','13 Aralık 2026 – 13 Nisan 2027 · Aslan 27°01′ → 17°00′','Büyüme ve genişleme planlarını içe dönerek yeniden tartma zamanı. Aslan\'da yaratıcılık, görünür olma ve cömertlik temaları gözden geçirilir.'],['Satürn','Koç','9 Ağustos – 24 Aralık 2027 · Koç 27°53′ → 21°01′','Sorumluluklar, yapılar ve sınırlar yeniden ele alınır. Koç\'ta yeni başlatılan girişimlerin ne kadar sağlam olduğu sınanabilir.'],['Uranüs','İkizler','15 Eylül 2027 – 13 Şubat 2028 · İkizler 9°58′ → 5°56′ (ayrıca 10 Eylül 2026 – 8 Şubat 2027)','Değişimin hızı yavaşlar, yeni fikirleri sindirmek için zaman açılır. İkizler\'de iletişim, bilgi ve teknoloji temaları öne çıkar.'],['Neptün','Koç','10 Temmuz – 15 Aralık 2027 · Koç 6°40′ → 3°51′','İdeallerin ve hayallerin gerçeklikle sınandığı bir dönem. Neye inandığımızı ve neyi idealize ettiğimizi ayırmaya davet eder.'],['Plüton','Kova','8 Mayıs – 18 Ekim 2027 · Kova 7°11′ → 4°45′','Kolektif dönüşüm temaları, güç ilişkileri ve topluluk yapıları derinden gözden geçirilir.']];
+var FAQ=[['2027\'de Merkür kaç kez retro oluyor?','Üç kez: 9 Şubat – 3 Mart (Balık–Kova), 10 Haziran – 4 Temmuz (Yengeç–İkizler) ve 7 – 28 Ekim (Akrep–Terazi).'],['Merkür\'ün durağan günleri ne demek?','Merkür\'ün retro başlamadan önce yavaşlayıp neredeyse aynı derecede durduğu günlerdir. Bu sayfada retro başlangıcından önceki 2 gün durağan kabul edilir.'],['Gölge dönemi nedir?','Merkür\'ün retroda geri döneceği dereceleri retrodan önce ilk kez geçtiği ve retrodan sonra yeniden geçtiği haftalardır.'],['Merkür retrosunda yeni bir işe başlamak kötü mü?','Kötü gideceği anlamına gelmez. Retro bir gözden geçirme dönemidir; uzun vadeli başlangıçlar için gelenek retro dışını önerir ama bu mutlak bir kural değildir.'],['Retro tarihlerini takvimime nasıl eklerim?','Her Merkür retrosunun altındaki "Takvime ekle" düğmelerini kullanabilir ya da tüm yıl için Gökyüzü Takvimi\'ne abone olabilirsiniz.'],['Hesaplama kaynağı nedir?','Gezegen konumları Swiss Ephemeris ile hesaplandı ve Solar Fire verileriyle karşılaştırılarak kontrol edildi.']];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function pct(d){return((d-1)/365*100).toFixed(2);}
+function wid(s,e){return(((e-s+1)/365)*100).toFixed(2);}
+function fmt(ms){return new Date(ms).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Istanbul'});}
+function z(s){return new Date(T(s)).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';}
+function run(){
+ var main=document.querySelector('main')||document.querySelector('#page');if(!main||document.getElementById('aa-rt'))return;
+ var now=Date.now();
+ var act=[];PER.forEach(function(p){if(now>=T(p[1])&&now<T(p[2])&&act.indexOf(p[0])<0)act.push(p[0]);});
+ var ms='Merkür direkt hareket ediyor';
+ MS.forEach(function(m){if(now>=T(m.sr)&&now<T(m.sd))ms='Merkür retro hareket ediyor';else if(now>=T(m.sr)-1728e5&&now<T(m.sr))ms='Merkür durağan';else if(now>=T(m.pre)&&now<T(m.sr))ms='Merkür retro öncesi gölgede';else if(now>=T(m.sd)&&now<T(m.post))ms='Merkür retro sonrası gölgede';});
+ var nx=null;R.forEach(function(m){if(!nx&&T(m.sr)>now)nx=m;});
+ var y0=T('2027-01-01T00:00'),doy=Math.floor((now-y0)/864e5)+1,showToday=doy>=1&&doy<=365;
+ var h='';
+ h+='<header class="hero"><div class="w"><p class="kick">GÖKYÜZÜ TAKVİMİ · 2027</p><h1>2027 Retroları</h1><p class="l">Retro hareket eden gezegenlerin tarihleri, dereceleri ve dönemlerin temaları. Saatler İstanbul saatine göredir.</p><nav class="nav" aria-label="Bölümler"><a class="p" href="#merkur">Merkür · 3 retro</a><a href="#dis">Mars ve dış gezegenler</a><a href="#sss">Sık sorulan sorular</a></nav></div></header>';
+ h+='<div style="padding:0 24px"><div class="now" aria-label="Şu an gökyüzünde"><div class="c"><span class="lab">ŞU AN GÖKYÜZÜNDE · '+esc(fmt(now).toLocaleUpperCase('tr-TR'))+'</span><span class="big">'+ms+'</span></div>'+(nx?'<div class="c"><span class="lab">BİR SONRAKİ MERKÜR RETROSU</span><span style="font-size:17px"><b>'+Math.ceil((T(nx.sr)-now)/864e5)+' gün</b> · '+esc(fmt(T(nx.sr)))+'</span></div>':'')+'<div class="c" style="flex:1 1 220px"><span class="lab">ŞU AN RETRODA</span><span style="font-size:17px">'+(act.length?act.join(', '):'Retroda gezegen yok')+'</span></div></div></div>';
+ h+='<section class="sec" style="padding-top:40px"><div class="w"><div class="exp"><div><p class="lab">GÖLGE DÖNEMİ</p><p>Merkür\'ün retroda geri döneceği dereceler arasında geçirdiği, retronun öncesi ve sonrasındaki haftalar.</p></div><div><p class="lab">DURAĞAN GÜNLER</p><p>Retro başlangıcından önceki 2 gün; önemli imza, gönderim ve kararlar için takviminizde esnek pay bırakın.</p></div><div><p class="lab">KORKMAYALIM</p><p>Retro sorunların nedeni değil, "dur ve değerlendir" zamanı. <a href="https://astrolojibulteni.substack.com/p/merkur-retrosuna-dair-gercekler">Merkür Retrosuna Dair Gerçekler</a></p></div></div></div></section>';
+ h+='<section class="sec"><div class="w"><div class="row"><h2>Yıl boyunca retrolar</h2><div class="leg"><span><i class="sw" style="background:#951414"></i>Retro</span><span><i class="sw" style="background:#ecd6d2"></i>Gölge</span><span><i class="sw" style="width:10px;border-radius:50%;background:#1d231c"></i>Durağan günler</span>'+(showToday?'<span><i class="sw" style="width:2px;height:14px;background:#2f5d3a"></i>Bugün</span>':'')+'</div></div><div class="tl"><div class="tli"><div class="tr"><span></span><div class="mo">'+['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'].map(function(m){return '<span>'+m+'</span>';}).join('')+'</div></div><div class="rows">';
+ ROWS.forEach(function(r,ri){
+  h+='<div class="tr"><span class="pn"><span class="gl" aria-hidden="true">'+r[1]+'</span>'+r[0]+'</span><div class="trk">';
+  r[2].forEach(function(b){h+='<span class="bar'+(b[3]?' sh':'')+'" title="'+esc(b[2])+'" style="left:'+pct(b[0])+'%;width:'+wid(b[0],b[1])+'%"></span>';});
+  if(ri===0){R.forEach(function(m,k){h+='<button type="button" class="bar" data-i="'+k+'" aria-pressed="'+(k===0)+'" aria-label="'+(k+1)+'. Merkür retrosu: '+esc(m.d[2][1].split(',')[0]+' – '+m.d[4][1].split(',')[0])+'" title="'+esc(m.d[2][1].split(',')[0]+' – '+m.d[4][1].split(',')[0])+'" style="left:'+pct(m.b[0])+'%;width:'+wid(m.b[0],m.b[1])+'%"></button>';h+='<span class="dot" title="Durağan günler" style="left:'+pct(m.b[0]-1.5)+'%"></span>';});}
+  h+='</div></div>';
+ });
+ if(showToday)h+='<div style="position:absolute;top:0;bottom:0;left:122px;right:0;pointer-events:none"><div class="today" style="left:'+pct(doy)+'%"><span>Bugün</span></div></div>';
+ h+='</div></div></div><p class="note">Merkür çubuklarına tıklayınca aşağıdaki ilgili retro açılır. Çubukların üzerine gelince tarih aralığı görünür.</p></div></section>';
+ h+='<section class="sec" id="merkur"><div class="w"><h2>2027 Merkür Retroları</h2><p class="txt" style="color:#4b4f49;max-width:780px;font-size:17px">Merkür 2027\'de üç kez retro hareket ediyor. Merkür retrosu korkulması gereken bir dönem değil. Retro, sorunların nedeni değildir; gözden kaçan ayrıntıları ve yarım kalmış konuları görünür kılar. Bu yüzden onu bir "dur ve değerlendir" zamanı olarak okumak daha doğru. Merkür retrosunun ne olduğunu ve ne olmadığını <a href="https://astrolojibulteni.substack.com/p/merkur-retrosuna-dair-gercekler">Merkür Retrosuna Dair Gerçekler</a> yazımda ayrıntılı anlattım.</p><div class="tabs" role="tablist" aria-label="Merkür retroları">';
+ R.forEach(function(m,k){h+='<button type="button" class="tab" role="tab" id="aa-rt-t'+k+'" aria-controls="aa-rt-p" aria-selected="'+(k===0)+'" data-i="'+k+'"><span class="k">'+m.k+'</span><span class="t"><span aria-hidden="true" style="font-family:\'Segoe UI Symbol\',\'Apple Symbols\',serif">'+m.g+'</span>'+m.t+'</span></button>';});
+ h+='</div><div class="pan" id="aa-rt-p" role="tabpanel"></div></div></section>';
+ h+='<section class="dis" id="dis"><div class="w"><h2 style="font-size:34px">Mars ve dış gezegen retroları</h2><p class="txt" style="color:#4b4f49;max-width:780px">Dış gezegenler her yıl birkaç ay retro hareket eder. Bu dönemler kişisel günlük işlerden çok kolektif temaları ve uzun soluklu süreçleri gözden geçirmeye davet eder.</p><div class="og">';
+ OUT.forEach(function(o){h+='<article><div class="row"><h3>'+o[0]+'</h3><span style="font-size:13px;color:#6b6f69">'+o[1]+'</span></div><p class="rg">'+o[2]+'</p><p>'+o[3]+'</p></article>';});
+ h+='</div></div></section>';
+ h+='<section class="sec" id="sss"><div class="w faq"><h2>Sık sorulan sorular</h2><div>';
+ FAQ.forEach(function(f){h+='<details><summary>'+esc(f[0])+'</summary><p>'+esc(f[1])+'</p></details>';});
+ h+='</div><p class="note">Tüm gökyüzü olayları ve takviminize ekleme seçenekleri için <a href="/astroloji-takvimi">Gökyüzü Takvimi</a>.</p></div></section>';
+ h+='<section class="news" id="haber"><div class="w"><div style="display:flex;flex-direction:column;gap:6px;flex:1 1 360px"><h2>Astroloji Bülteni</h2><p>Aylık gökyüzü yazıları, retrolar ve tutulmalar e-postanızda. Ücretsiz, Substack üzerinden.</p></div><iframe src="https://astrolojibulteni.substack.com/embed" title="Substack bülten kaydı" loading="lazy" frameborder="0" scrolling="no"></iframe></div></section>';
+ var root=document.createElement('div');root.id='aa-rt';root.className='aa-rt';root.innerHTML=h;
+ main.insertBefore(root,main.firstChild);
+ var hd=document.querySelector('#header')||document.querySelector('header');if(hd&&/fixed|sticky/.test(getComputedStyle(hd).position)){var hh=hd.offsetHeight;root.querySelector('.hero').style.paddingTop=(hh+40)+'px';root.style.setProperty('--hh',(hh+12)+'px');}
+ document.body.classList.add('aa-rt-ready');
+ var ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage','mainEntity':FAQ.map(function(f){return{'@type':'Question','name':f[0],'acceptedAnswer':{'@type':'Answer','text':f[1]}};})});document.head.appendChild(ld);
+ var cur=0,asc=-1,pan=root.querySelector('#aa-rt-p');
+ function render(){
+  var m=R[cur],p='<div class="col"><div class="dl">'+m.d.map(function(x){return '<div><span>'+x[0]+'</span><span>'+x[1]+'</span></div>';}).join('')+'</div>';
+  var gc='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Merkür retrosu ('+m.t.replace(' → ','–')+')')+'&dates='+z(m.sr)+'/'+z(m.sd)+'&details='+encodeURIComponent(m.d.map(function(x){return x[0]+': '+x[1];}).join('\n')+'\n\nhttps://www.alaraakkamis.com/2027-retrolari');
+  p+='<div class="cal"><span class="lab">TAKVİME EKLE</span><div class="bt"><a class="pill p" href="'+gc+'" target="_blank" rel="noopener">Google Takvim</a><a class="pill" href="'+ICS+(cur+1)+'.ics">iPhone / Outlook (.ics)</a></div><p class="note" style="font-size:13px;line-height:1.5">Gölge başlangıcı, durağan günler, retro dönemi ve gölge bitişi hatırlatmalarıyla eklenir (.ics). Tüm yıl için: <a href="/astroloji-takvimi">Gökyüzü Takvimi\'ne abone olun</a>.</p></div></div>';
+  p+='<div class="col"><p class="txt">'+m.x+'</p><div class="gb"><div style="border:1px solid #d9e3d6"><h3 style="color:#2f5d3a">Neler için uygun?</h3><ul>'+m.good.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></div><div style="border:1px solid #ecd6d2"><h3 style="color:#951414">Nelere dikkat?</h3><ul>'+m.bad.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></div></div>';
+  p+='<div class="asc"><div class="row" style="align-items:center"><h3>Bu retro sizde hangi alanda?</h3><label>Yükseleniniz <select id="aa-rt-asc"><option value="">Seçin</option>'+SIGNS.map(function(s,k){return '<option value="'+k+'"'+(k===asc?' selected':'')+'>'+s+'</option>';}).join('')+'</select></label></div>';
+  if(asc<0)p+='<p style="color:#4b4f49">Yükselen burcunuzu seçin; retronun haritanızın hangi evlerinden geçtiğini görün.</p>';
+  else{var h1=((m.s1-asc+12)%12)+1,h2=((m.s2-asc+12)%12)+1;p+='<p>'+SIGNS[asc]+' yükselen için Merkür bu retroya '+h1+'. evinizde başlıyor, retro hareketle '+h2+'. evinize geçiyor. Gözden geçirme bu iki evin konularında yoğunlaşabilir.</p><p><b>'+h1+'. ev ('+SIGNS[m.s1]+')</b> · '+HOUSE[h1-1]+'</p><p><b>'+h2+'. ev ('+SIGNS[m.s2]+')</b> · '+HOUSE[h2-1]+'</p><p class="note" style="font-size:13px">Tam burç ev sistemiyle hesaplanır. Doğum haritanızdaki diğer etkiler deneyimi değiştirir.</p>';}
+  p+='</div></div>';
+  pan.innerHTML=p;pan.setAttribute('aria-labelledby','aa-rt-t'+cur);
+  pan.querySelector('#aa-rt-asc').addEventListener('change',function(e){asc=e.target.value===''?-1:+e.target.value;render();});
+  [].forEach.call(root.querySelectorAll('.tab'),function(b){b.setAttribute('aria-selected',+b.getAttribute('data-i')===cur?'true':'false');});
+  [].forEach.call(root.querySelectorAll('button.bar'),function(b){b.setAttribute('aria-pressed',+b.getAttribute('data-i')===cur?'true':'false');});
+ }
+ [].forEach.call(root.querySelectorAll('.tab'),function(b){b.addEventListener('click',function(){cur=+b.getAttribute('data-i');render();});});
+ [].forEach.call(root.querySelectorAll('button.bar'),function(b){b.addEventListener('click',function(){cur=+b.getAttribute('data-i');render();document.getElementById('merkur').scrollIntoView({behavior:'smooth'});});});
+ render();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script><!--aa-retro:end-->
