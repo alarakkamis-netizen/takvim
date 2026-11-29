@@ -94,7 +94,7 @@ function strip(){
  if(hd&&hd.parentNode) hd.parentNode.insertBefore(el,hd); else document.body.insertBefore(el,document.body.firstChild);
 }
 strip();
-if(path!=='/') return;
+if(path!=='/'&&path!=='/home') return;
 // moon phase
 var Q=D.Q,qi=-1;for(var j=0;j<Q.length-1;j++){if(Q[j][0]<=now&&now<Q[j+1][0]){qi=j;break;}}
 if(qi<0) return;
