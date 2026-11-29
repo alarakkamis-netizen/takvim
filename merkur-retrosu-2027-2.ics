@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrolari//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Merkür retrosu 2 (Yengeç–İkizler)
+BEGIN:VEVENT
+UID:aa-merkur-2027-2-gs@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270526T060300Z
+DTEND:20270526T063300Z
+SUMMARY:Merkür gölge dönemi başlıyor (Yengeç–İkizler)
+DESCRIPTION:Merkür retroda geri döneceği dereceye (İkizler 27°28′) i
+ lk kez ulaşıyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür gölge dönemi başlıyor (Yengeç–İkizler)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-2-st@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270608T181500Z
+DTEND:20270610T181500Z
+SUMMARY:Merkür durağan (Yengeç–İkizler)
+DESCRIPTION:Retro başlangıcından önceki 2 gün. Önemli imza ve kararla
+ r için esnek pay bırakın.\n\nhttps://www.alaraakkamis.com/2027-retrolar
+ i
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür durağan (Yengeç–İkizler)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-2-rx@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270610T181500Z
+DTEND:20270704T193900Z
+SUMMARY:Merkür retrosu (Yengeç–İkizler)
+DESCRIPTION:Retro başlangıcı Yengeç 6°22′\, direkt hareketine dönü
+ yor (retro bitişi) İkizler 27°28′.\n\nhttps://www.alaraakkamis.com/20
+ 27-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür retrosu (Yengeç–İkizler)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-2-ge@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270719T084200Z
+DTEND:20270719T091200Z
+SUMMARY:Merkür gölge dönemi bitiyor (Yengeç–İkizler)
+DESCRIPTION:Merkür retronun başladığı dereceyi (Yengeç 6°22′) yeni
+ den geçiyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür gölge dönemi bitiyor (Yengeç–İkizler)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

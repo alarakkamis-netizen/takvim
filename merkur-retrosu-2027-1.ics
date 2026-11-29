@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrolari//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Merkür retrosu 1 (Balık–Kova)
+BEGIN:VEVENT
+UID:aa-merkur-2027-1-gs@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270125T185700Z
+DTEND:20270125T192700Z
+SUMMARY:Merkür gölge dönemi başlıyor (Balık–Kova)
+DESCRIPTION:Merkür retroda geri döneceği dereceye (Kova 20°55′) ilk k
+ ez ulaşıyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür gölge dönemi başlıyor (Balık–Kova)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-1-st@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270207T173600Z
+DTEND:20270209T173600Z
+SUMMARY:Merkür durağan (Balık–Kova)
+DESCRIPTION:Retro başlangıcından önceki 2 gün. Önemli imza ve kararla
+ r için esnek pay bırakın.\n\nhttps://www.alaraakkamis.com/2027-retrolar
+ i
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür durağan (Balık–Kova)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-1-rx@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270209T173600Z
+DTEND:20270303T123200Z
+SUMMARY:Merkür retrosu (Balık–Kova)
+DESCRIPTION:Retro başlangıcı Balık 5°59′\, direkt hareketine dönüy
+ or (retro bitişi) Kova 20°55′.\n\nhttps://www.alaraakkamis.com/2027-re
+ trolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür retrosu (Balık–Kova)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-1-ge@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270323T145800Z
+DTEND:20270323T152800Z
+SUMMARY:Merkür gölge dönemi bitiyor (Balık–Kova)
+DESCRIPTION:Merkür retronun başladığı dereceyi (Balık 5°59′) yenid
+ en geçiyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür gölge dönemi bitiyor (Balık–Kova)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

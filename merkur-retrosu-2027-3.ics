@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrolari//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Merkür retrosu 3 (Akrep–Terazi)
+BEGIN:VEVENT
+UID:aa-merkur-2027-3-gs@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20270917T072800Z
+DTEND:20270917T075800Z
+SUMMARY:Merkür gölge dönemi başlıyor (Akrep–Terazi)
+DESCRIPTION:Merkür retroda geri döneceği dereceye (Terazi 19°19′) ilk
+  kez ulaşıyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür gölge dönemi başlıyor (Akrep–Terazi)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-3-st@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20271005T143700Z
+DTEND:20271007T143700Z
+SUMMARY:Merkür durağan (Akrep–Terazi)
+DESCRIPTION:Retro başlangıcından önceki 2 gün. Önemli imza ve kararla
+ r için esnek pay bırakın.\n\nhttps://www.alaraakkamis.com/2027-retrolar
+ i
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür durağan (Akrep–Terazi)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-3-rx@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20271007T143700Z
+DTEND:20271028T141000Z
+SUMMARY:Merkür retrosu (Akrep–Terazi)
+DESCRIPTION:Retro başlangıcı Akrep 4°56′\, direkt hareketine dönüyo
+ r (retro bitişi) Terazi 19°19′.\n\nhttps://www.alaraakkamis.com/2027-r
+ etrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür retrosu (Akrep–Terazi)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-merkur-2027-3-ge@alaraakkamis.com
+DTSTAMP:20261129T120000Z
+DTSTART:20271113T095400Z
+DTEND:20271113T102400Z
+SUMMARY:Merkür gölge dönemi bitiyor (Akrep–Terazi)
+DESCRIPTION:Merkür retronun başladığı dereceyi (Akrep 4°56′) yenide
+ n geçiyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Merkür gölge dönemi bitiyor (Akrep–Terazi)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
