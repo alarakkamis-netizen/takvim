@@ -1,0 +1,128 @@
+<!--aa-home:start-->
+<style>
+.aa-st{background:#f5eee2;color:#221c1a;font:12.5px/1.4 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;border-bottom:1px solid #e0d4c3;position:relative;z-index:5}
+.aa-st__in{max-width:1280px;margin:0 auto;padding:9px 4vw;display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
+.aa-st__k{display:inline-flex;align-items:center;gap:8px;color:#7a1010;letter-spacing:.18em;font-size:11px;font-weight:600}
+.aa-st__k i{width:6px;height:6px;border-radius:50%;background:#b8923f;box-shadow:0 0 0 3px rgba(184,146,63,.2)}
+.aa-st__m{color:#6b5f57}
+.aa-st a{margin-left:auto;color:#7a1010!important;text-decoration:none!important;letter-spacing:.06em}
+.aa-st a:hover{text-decoration:underline!important}
+@media (max-width:767px){.aa-st__in{gap:2px 14px;padding:8px 6vw}.aa-st__x{display:none}.aa-st a{margin-left:0}}
+.aa-hm{font-family:'DM Sans',system-ui,sans-serif;color:#221c1a}
+.aa-hm *{box-sizing:border-box}
+.aa-hm h2,.aa-hm h3{font-family:'EB Garamond',Georgia,serif;font-weight:500;margin:0;letter-spacing:0}
+.aa-mo{position:relative;overflow:hidden;background:#1d231c;color:#f1ede3;padding:56px 6vw}
+.aa-mo__in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px 56px;align-items:center}
+.aa-mo__now{display:flex;align-items:center;gap:28px}
+.aa-mo__now svg{flex:none;width:140px;height:140px}
+.aa-mo__k{font-size:12px;letter-spacing:.2em;color:#e3c88e}
+.aa-mo__t{font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:34px;line-height:1.1;margin:6px 0}
+.aa-mo__s{font-size:15px;color:#cfc8b8}
+.aa-mo__q{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-top:1px solid rgba(241,237,227,.18);padding-top:18px}
+.aa-mo__q div{display:flex;flex-direction:column;gap:3px}
+.aa-mo__q b{font-weight:400;font-size:11px;letter-spacing:.16em;color:#e3c88e}
+.aa-mo__q span{font-family:'EB Garamond',Georgia,serif;font-size:20px}
+.aa-mo__q small{font-size:13px;color:#b9b09f}
+.aa-mo__q a{grid-column:1/-1;color:#e3c88e!important;font-size:14px;text-underline-offset:5px}
+@media (max-width:767px){.aa-mo__q{grid-template-columns:repeat(2,minmax(0,1fr))}.aa-mo__now svg{width:110px;height:110px}.aa-mo__t{font-size:28px}}
+.aa-sb{background:#fbf7f0;border-top:1px solid #e7ddd0;border-bottom:1px solid #e7ddd0;padding:80px 6vw 88px}
+.aa-sb__in{max-width:1280px;margin:0 auto}
+.aa-sb__hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #d8cbb6;padding-bottom:18px;margin-bottom:32px}
+.aa-sb__hd h2{font-size:44px}
+.aa-sb__hd h2::after{content:"";display:block;height:2px;width:96px;background:#b8923f;margin-top:12px}
+.aa-sb__hd a,.aa-sb__c a.aa-sb__l{color:#7a1010!important;font-size:15px;text-underline-offset:5px}
+.aa-sb__g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+.aa-sb__c{display:flex;flex-direction:column;gap:12px;border-top:2px solid #221c1a;padding-top:18px}
+.aa-sb__c .aa-ph{display:block;position:relative;overflow:hidden;aspect-ratio:16/10;background:#2a2420}
+.aa-sb__c .aa-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.aa-sb__c .aa-ph::after{content:"";position:absolute;inset:12px;border:1px solid rgba(241,208,142,0);transition:border-color .5s,inset .5s;pointer-events:none}
+.aa-sb__c:hover .aa-ph img{transform:scale(1.05)}
+.aa-sb__c:hover .aa-ph::after{border-color:rgba(241,208,142,.9);inset:16px}
+.aa-sb__kk{font-size:12px;letter-spacing:.16em;color:#7a1010}
+.aa-sb__c h3{font-size:27px;line-height:1.15}
+.aa-sb__c h3 a{color:inherit!important;text-decoration:none!important}
+.aa-sb__c p{margin:0;font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:18px;line-height:1.45;color:#4f4641}
+@media (max-width:767px){.aa-sb{padding:56px 6vw 64px}.aa-sb__hd h2{font-size:34px}}
+.user-items-list-item-container .list-item-media-inner{overflow:hidden;position:relative}
+.user-items-list-item-container .list-item-media-inner img{transition:transform .9s cubic-bezier(.2,.7,.2,1)!important}
+.user-items-list-item-container .list-item:hover .list-item-media-inner img{transform:scale(1.05)}
+.user-items-list-item-container .list-item-media-inner::after{content:"";position:absolute;inset:12px;border:1px solid rgba(241,208,142,0);transition:border-color .5s,inset .5s;pointer-events:none}
+.user-items-list-item-container .list-item:hover .list-item-media-inner::after{border-color:rgba(241,208,142,.9);inset:16px}
+@supports (animation-timeline:view()){
+@keyframes aaPx{from{transform:translateY(-5%) scale(1.12)}to{transform:translateY(5%) scale(1.12)}}
+section[data-section-id="69aec0b20d269d0271ec1769"] .section-background img{animation:aaPx linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+}
+@media (prefers-reduced-motion:reduce){section[data-section-id="69aec0b20d269d0271ec1769"] .section-background img{animation:none!important}.aa-sb__c .aa-ph img,.user-items-list-item-container .list-item-media-inner img{transition:none!important}}
+</style>
+<script>
+(function(){
+var D={"Q":[[1792339955,1,9],[1792987904,2,1],[1793564901,3,4],[1794207723,0,7],[1794916065,1,10],[1795532009,2,2],[1796105315,3,5],[1796777506,0,8],[1797486156,1,11],[1798075689,2,3],[1798657165,3,6],[1799353458,0,9],[1800045267,1,0],[1800620238,2,4],[1801220124,3,7],[1801929362,0,10],[1802591905,1,1],[1803165814,2,5],[1803791785,3,8],[1804498164,0,11],[1805127907,1,2],[1805712223,2,6],[1806368031,3,9],[1807055465,0,0],[1807656993,1,3],[1808260024,2,7],[1808943466,3,10],[1809601112,0,1],[1810183427,1,4],[1810810735,2,7],[1811512670,3,11],[1812138015,0,2],[1812711362,1,5],[1813365854,2,8],[1814072055,3,0],[1814670118,0,3],[1815244735,1,6],[1815925488,2,9],[1816620889,3,1],[1817201108,0,4],[1817787245,1,7],[1818487715,2,10],[1819160835,3,2],[1819734065,0,5],[1820341873,1,8],[1821049406,2,11],[1821694822,3,3],[1822271759,0,6],[1822909638,1,9],[1823608015,2,0],[1824226143,3,3],[1824816988,0,7],[1825487995,1,10],[1826162750,2,1],[1826758087,3,4],[1827372261,0,8],[1828070523,1,11],[1828714122,2,2],[1829293849,3,5],[1829938334,0,9]],"R":{"me":[[1792825968,1794585237],[1802194569,1804077126],[1812651319,1814729968],[1822919829,1824732643]],"ve":[[1791011751,1794616050]],"ma":[[1799585968,1806588498]],"ju":[[1797123396,1807582276]],"sa":[[1785095808,1796945462],[1817834756,1829616442]],"ur":[[1789064841,1802089768],[1820999373,1834012191]],"ne":[[1783421679,1797113842],[1815172862,1828861581]],"pl":[[1809780851,1823831546]]},"SH":[[1791097967,1792825968,1794585237,1796025237],[1800898568,1802194569,1804077126,1805819526],[1811304918,1812651319,1814729968,1815989968],[1821163028,1822919829,1824732643,1826100643]],"V":[[1793483975,1793506688,4],[1793664627,1793694462,5],[1793775447,1793889496,6],[1794057585,1794091194,7],[1794266712,1794299743,8],[1794482944,1794515232,9],[1794682532,1794734651,10],[1794925549,1794950364,11],[1795139168,1795153931,0],[1795333112,1795342178,1],[1795514948,1795518574,2],[1795670611,1795690266,3],[1795844410,1795864835,4],[1796033423,1796047955,5],[1796202643,1796241831,6],[1796424023,1796445300,7],[1796634454,1796655991,8],[1796850366,1796872116,9],[1796929940,1797091534,10],[1797287970,1797309335,11],[1797486158,1797518059,0],[1797698390,1797712179,1],[1797873973,1797892023,2],[1798045259,1798063099,3],[1798157359,1798233133,4],[1798389509,1798409569,5],[1798539456,1798597597,6],[1798774041,1798798550,7],[1798983181,1799009815,8],[1799198581,1799227030,9],[1799385065,1799446249,10],[1799632714,1799663745,11],[1799825536,1799874811,0],[1800045267,1800074624,1],[1800248250,1800261165,2],[1800406876,1800436859,3],[1800492323,1800607515,4],[1800747198,1800780295,5],[1800899761,1800961936,6],[1801122369,1801156870,7],[1801355767,1801365217,8],[1801573512,1801582376,9],[1801659157,1801801712,10],[1801964803,1802017900,11],[1802058752,1802227713,0],[1802382524,1802429066,1],[1802591906,1802620716,2],[1802789393,1802803103,3],[1802900948,1802979060,4],[1803139296,1803153542,5],[1803282813,1803332663,6],[1803513508,1803522254,7],[1803710108,1803725550,8],[1803917945,1803940528,9],[1804037841,1804159897,10],[1804341624,1804375523,11],[1804498166,1804582949,0],[1804741580,1804781770,1],[1804944761,1804973423,2],[1805143928,1805159438,3],[1805323910,1805341236,4],[1805472994,1805521012,5],[1805535216,1805702495,6],[1805875127,1805890693,7],[1806030248,1806090187,8],[1806237542,1806301977,9],[1806423155,1806520784,10],[1806672522,1806737102,11],[1806902505,1806943699,0],[1807082470,1807139375,1],[1807273330,1807327272,2],[1807459799,1807511510,3],[1807656996,1807694994,4],[1807854725,1807879159,5],[1808052984,1808065306,6],[1808210359,1808256033,7],[1808410357,1808455032,8],[1808621676,1808664713,9],[1808810345,1808882613,10],[1809066684,1809100335,11],[1809204430,1809308564,0],[1809482928,1809503559,1],[1809672507,1809687990,2],[1809856497,1809867548,3],[1810021526,1810047629,4],[1810229505,1810231530,5],[1810385276,1810420406,6],[1810565720,1810614792,7],[1810810738,1810816035,8],[1810976311,1811025755,9],[1811194185,1811243091,10],[1811456608,1811462102,11],[1811588602,1811673557,0],[1811833313,1811871180,1],[1812018180,1812055392,2],[1812199470,1812231533,3],[1812401713,1812406373,4],[1812554506,1812585627,5],[1812711365,1812772625,6],[1812936812,1812968232,7],[1813121147,1813172006,8],[1813365858,1813383325,9],[1813570616,1813600826,10],[1813791741,1813820448,11],[1814033291,1814034918,0],[1814228865,1814237180,1],[1814395299,1814424949,2],[1814587518,1814601501,3],[1814754947,1814773217,4],[1814933461,1814947012,5],[1815118108,1815128611,6],[1815317379,1815321278,7],[1815520126,1815525167,8],[1815723675,1815737941,9],[1815937576,1815956129,10],[1816168660,1816175646,11],[1816357666,1816391360,0],[1816587804,1816597671,1],[1816723686,1816790999,2],[1816958916,1816971890,3],[1817135639,1817144694,4],[1817303452,1817315821,5],[1817369167,1817492081,6],[1817665483,1817679157,7],[1817787247,1817879739,8],[1818076729,1818092062,9],[1818295065,1818310775,10],[1818514122,1818529899,11],[1818599525,1818744859,0],[1818947756,1818952365,1],[1819032158,1819149993,2],[1819322428,1819336842,3],[1819500363,1819514551,4],[1819680058,1819687424,5],[1819848524,1819861619,6],[1820027160,1820043839,7],[1820171148,1820239270,8],[1820428100,1820448703,9],[1820644954,1820666991,10],[1820863179,1820885931,11],[1821049408,1821099376,0],[1821282002,1821305114,1],[1821489191,1821503143,2],[1821670517,1821693729,3],[1821866613,1821877225,4],[1822031722,1822055286,5],[1822160911,1822231826,6],[1822386281,1822412722,7],[1822545740,1822604154,8],[1822791678,1822809558,9],[1822990861,1823026178,10],[1823220203,1823245293,11],[1823447038,1823458177,0],[1823625455,1823661410,1],[1823776575,1823856379,2],[1824025733,1824045888,3],[1824226146,1824231770,4],[1824377783,1824414824,5],[1824552781,1824596471,6],[1824740384,1824780166,7],[1824962411,1824971055,8],[1825126799,1825173636,9],[1825339449,1825387993,10],[1825582184,1825607337,11],[1825763487,1825821503,0],[1825974962,1826024267,1],[1826168811,1826216065,2],[1826358036,1826401166,3],[1826560651,1826584054,4],[1826758089,1826767509,5],[1826940399,1826952749,6],[1827140715,1827141011,7],[1827314503,1827334837,8],[1827500546,1827537501,9],[1827713838,1827750361,10],[1827906388,1827969598,11],[1828154382,1828186226,0],[1828333036,1828391737,1],[1828558672,1828583677,2],[1828742640,1828765442,3],[1828921328,1828942860,4],[1829120205,1829121404,5],[1829293851,1829304793,6],[1829437226,1829494828,7],[1829671895,1829692203,8],[1829877223,1829897449,9],[1830090526,1830110640,10],[1830264110,1830329567,11]]};
+var path=location.pathname.replace(/\/+$/,'')||'/';
+if(/^\/(en|it)(\/|$)/.test(path)) return;
+if(document.body.classList.contains('sqs-edit-mode')) {}
+var SG=['Koç','Boğa','İkizler','Yengeç','Aslan','Başak','Terazi','Akrep','Yay','Oğlak','Kova','Balık'];
+var LOC=["Koç'ta","Boğa'da","İkizler'de","Yengeç'te","Aslan'da","Başak'ta","Terazi'de","Akrep'te","Yay'da","Oğlak'ta","Kova'da","Balık'ta"];
+var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+var PN={me:'Merkür',ve:'Venüs',ma:'Mars',ju:'Jüpiter',sa:'Satürn',ur:'Uranüs',ne:'Neptün',pl:'Plüton'};
+var IST=3*3600;
+function d(t){var x=new Date((t+IST)*1000);return {d:x.getUTCDate(),m:x.getUTCMonth(),y:x.getUTCFullYear(),h:('0'+x.getUTCHours()).slice(-2),mi:('0'+x.getUTCMinutes()).slice(-2)};}
+function hm(t){var a=d(t);return a.h+'.'+a.mi;}
+function dm(t){var a=d(t);return a.d+' '+AY[a.m];}
+var now=Math.floor(Date.now()/1000);
+// Moon sign from VOC ingress list
+var V=D.V,ms=null,inV=null,nextV=null;
+for(var i=0;i<V.length;i++){if(V[i][1]<=now) ms=V[i][2]; else {if(V[i][0]<=now) inV=V[i]; else if(!nextV) nextV=V[i]; if(!nextV&&inV&&V[i+1]) nextV=V[i+1]; break;}}
+if(ms===null&&V.length){ms=(V[0][2]+11)%12;}
+// retro now
+var rnow=[];for(var p in D.R){D.R[p].forEach(function(r){if(r[0]<=now&&now<r[1]&&rnow.indexOf(p)<0)rnow.push(p);});}
+var order=['me','ve','ma','ju','sa','ur','ne','pl'];rnow.sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});
+var meS='';D.SH.forEach(function(s){if(s[0]<=now&&now<s[1])meS='Merkür retro öncesi gölgede';else if(s[2]<=now&&now<s[3])meS='Merkür retro sonrası gölgede';});
+// strip
+function strip(){
+ if(document.querySelector('.aa-st')) return;
+ var vt='';
+ if(inV) vt='Ay boşlukta: şu an, '+(d(inV[1]).d!==d(now).d?dm(inV[1])+' ':'')+hm(inV[1])+'’e kadar';
+ else if(nextV) vt='Ay boşlukta: '+dm(nextV[0])+' '+hm(nextV[0])+'–'+(d(nextV[1]).d!==d(nextV[0]).d?dm(nextV[1])+' ':'')+hm(nextV[1]);
+ var el=document.createElement('div');el.className='aa-st';el.setAttribute('role','note');
+ el.innerHTML='<div class="aa-st__in"><span class="aa-st__k"><i aria-hidden="true"></i>ŞU AN GÖKYÜZÜNDE</span>'+
+  (ms!==null?'<span><span aria-hidden="true" style="color:#b8923f">☽︎</span> Ay '+LOC[ms]+'</span>':'')+
+  (vt?'<span class="aa-st__m">'+vt+'</span>':'')+
+  '<span>'+(rnow.length?'Retroda: '+rnow.map(function(p){return PN[p];}).join(', '):'Retroda gezegen yok')+'</span>'+
+  (meS?'<span class="aa-st__m aa-st__x">'+meS+'</span>':'')+
+  '<a href="/astroloji-takvimi">Gökyüzü Takvimi →</a></div>';
+ var hd=document.querySelector('#header')||document.querySelector('header');
+ if(hd&&hd.parentNode) hd.parentNode.insertBefore(el,hd); else document.body.insertBefore(el,document.body.firstChild);
+}
+strip();
+if(path!=='/') return;
+// moon phase
+var Q=D.Q,qi=-1;for(var j=0;j<Q.length-1;j++){if(Q[j][0]<=now&&now<Q[j+1][0]){qi=j;break;}}
+if(qi<0) return;
+var e=(Q[qi][1]*90+90*(now-Q[qi][0])/(Q[qi+1][0]-Q[qi][0]))%360;
+var k=(1-Math.cos(e*Math.PI/180))/2;
+var PH=['Yeni Ay','Hilal','İlk Dördün','Büyüyen Ay','Dolunay','Küçülen Ay','Son Dördün','Balsamik Ay'];
+var ph=PH[Math.floor(e/45)%8];
+var cx=90,cy=90,r=62,rx=(r*Math.abs(1-2*k)).toFixed(1),wax=e<180,big=k>0.5;
+var lit=wax?('M90 28 A62 62 0 0 1 90 152 A'+rx+' 62 0 0 '+(big?1:0)+' 90 28 Z'):('M90 28 A62 62 0 0 0 90 152 A'+rx+' 62 0 0 '+(big?0:1)+' 90 28 Z');
+var QN=['YENİ AY','İLK DÖRDÜN','DOLUNAY','SON DÖRDÜN'];
+var nx=Q.filter(function(q){return q[0]>now;}).slice(0,4);
+var mo='<section class="aa-hm aa-mo" aria-label="Ay\'ın evresi"><div class="aa-mo__in"><div class="aa-mo__now">'+
+ '<svg viewBox="0 0 180 180" role="img" aria-label="'+ph+', yüzde '+Math.round(k*100)+' aydınlık"><defs><radialGradient id="aaMg" cx="50%" cy="50%" r="50%"><stop offset="60%" stop-color="#e3c88e" stop-opacity=".18"/><stop offset="100%" stop-color="#e3c88e" stop-opacity="0"/></radialGradient></defs><circle cx="90" cy="90" r="88" fill="url(#aaMg)"/><circle cx="90" cy="90" r="62" fill="#2d342b" stroke="rgba(227,200,142,.35)"/><path d="'+lit+'" fill="#efe2c4"/></svg>'+
+ '<div><div class="aa-mo__k">AY\'IN EVRESİ · '+dm(now).toLocaleUpperCase('tr-TR')+'</div><div class="aa-mo__t">'+ph+'</div><div class="aa-mo__s">%'+Math.round(k*100)+' aydınlık'+(ms!==null?' · Ay '+LOC[ms]:'')+'</div></div></div>'+
+ '<div class="aa-mo__q">'+nx.map(function(q){return '<div><b>'+QN[q[1]]+'</b><span>'+dm(q[0])+'</span><small>'+hm(q[0])+' · '+SG[q[2]]+'</small></div>';}).join('')+
+ '<a href="/yeni-ay-dolunay-ve-tutulmalar">Yeni Ay, Dolunay ve Tutulmalar yazıları →</a></div></div></section>';
+var SB=[['https://substackcdn.com/image/fetch/w_800,h_500,c_fill,f_jpg,q_auto:good,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cbe8a06-491e-4b69-a75c-57b9d1c98f40_2146x1412.jpeg','MERKÜR RETROSU','Merkür Retrosu: Gerçekte Nedir, Ne Değildir?','Mitler, gerçekler, doğru bilinen yanlışlar…','https://astrolojibulteni.substack.com/p/merkur-retrosuna-dair-gercekler'],
+['https://images.unsplash.com/photo-1732173751999-7a94843708f7?fm=jpg&q=80&w=900','AY DÜĞÜMLERİ','Astrolojide Ay Düğümleri Nedir?','Kuzey ve Güney Ay Düğümü: ruhun yolculuğu, kader, gelişim ve değişim üzerine.','https://astrolojibulteni.substack.com/p/astrolojide-ay-dugumleri-nedir-kuzey'],
+['https://images.unsplash.com/photo-1470511067110-7262e88e114b?fm=jpg&q=80&w=900','REKTİFİKASYON','Doğum Saatinizden Emin Misiniz?','1 dakika bile astrolojik bir analizi değiştirebilir mi?','https://astrolojibulteni.substack.com/p/dogum-saatinizden-emin-misiniz']];
+var sb='<section class="aa-hm aa-sb" aria-label="Astroloji Bülteni\'nden"><div class="aa-sb__in"><div class="aa-sb__hd"><h2>Astroloji Bülteni\'nden</h2><a href="https://astrolojibulteni.substack.com" target="_blank" rel="noopener">Substack\'te tüm yazılar</a></div><div class="aa-sb__g">'+
+ SB.map(function(c){return '<article class="aa-sb__c"><a class="aa-ph" href="'+c[4]+'" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="'+c[0]+'" alt="" loading="lazy"></a><span class="aa-sb__kk">SUBSTACK · '+c[1]+'</span><h3><a href="'+c[4]+'" target="_blank" rel="noopener">'+c[2]+'</a></h3><p>'+c[3]+'</p><a class="aa-sb__l" href="'+c[4]+'" target="_blank" rel="noopener">Substack\'te okuyun →</a></article>';}).join('')+'</div></div></section>';
+function home(){
+ if(document.querySelector('.aa-mo')) return;
+ var hero=document.querySelector('section[data-section-id="69aec0b20d269d0271ec1769"]');
+ if(!hero) return;
+ hero.insertAdjacentHTML('afterend',mo+sb);
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',home); else home();
+})();
+</script>
+<!--aa-home:end-->
