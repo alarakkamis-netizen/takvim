@@ -1,6 +1,8 @@
 <!--aa-intl:start-->
 <style>
 .aa-st a+a{margin-left:0}
+html[lang] .aa-st.aa-st--i .aa-st__in{gap:4px 16px}
+@media (min-width:768px) and (max-width:1120px){.aa-st.aa-st--i .aa-st__k{display:none}}
 .aa-st a.aa-st__b{background:#951414;color:#fbf3ea!important;padding:3px 10px}
 .aa-st a.aa-st__b:hover{background:#7a1010;text-decoration:none!important}
 .aa-bk{background:#f5eee2;border-top:1px solid #e0d4c3;padding:64px 6vw;font-family:'DM Sans',system-ui,sans-serif;color:#221c1a;text-align:center}
@@ -22,7 +24,7 @@ var T={
   moonIn:'Moon in {s}',vocNow:'Moon void of course: now, until {t}',voc:'Moon void of course: {t}',retro:'Retrograde: ',noRetro:'No planets retrograde',
   pn:{me:'Mercury',ve:'Venus',ma:'Mars',ju:'Jupiter',sa:'Saturn',ur:'Uranus',ne:'Neptune',pl:'Pluto'},
   shPre:'Mercury in its pre-retrograde shadow',shPost:'Mercury in its post-retrograde shadow',
-  cal:['/en/astrology-calendar','Astrology Calendar →'],book:['/en/astrology-consultations','Book a reading →'],
+  cal:['/en/astrology-calendar','Calendar →'],book:['/en/astrology-consultations','Book a reading →'],
   bkK:'ONE-TO-ONE CONSULTATIONS',bkH:'Book a reading with me',bkT:'Birth chart, timing, rectification, relocation, synastry and electional astrology. Choose the session that fits your question.',bkB:'Book a reading →',
   un:'CERTIFIED ASTROLOGER · CONSULTANT · INSTRUCTOR · RESEARCHER',q:'A method learned without seeing its source remains nothing more than memorisation.',
   hP:'PAGES',pages:[['/en/about-alara-akkamis','About'],['/en/astrology-consultations','Consultations'],['/en/astrology-courses','Courses'],['/en/contact','Contact']],
@@ -34,7 +36,7 @@ var T={
   moonIn:'Luna in {s}',vocNow:'Luna vuota di corso: ora, fino alle {t}',voc:'Luna vuota di corso: {t}',retro:'Retrogradi: ',noRetro:'Nessun pianeta retrogrado',
   pn:{me:'Mercurio',ve:'Venere',ma:'Marte',ju:'Giove',sa:'Saturno',ur:'Urano',ne:'Nettuno',pl:'Plutone'},
   shPre:'Mercurio nell’ombra pre-retrograda',shPost:'Mercurio nell’ombra post-retrograda',
-  cal:['/it/calendario-astrologico','Calendario astrologico →'],book:['/it/consulenze-astrologiche','Prenoti una lettura →'],
+  cal:['/it/calendario-astrologico','Calendario →'],book:['/it/consulenze-astrologiche','Prenoti una lettura →'],
   bkK:'CONSULENZE INDIVIDUALI',bkH:'Prenoti una lettura con me',bkT:'Tema natale, tecniche di previsione, rettificazione, astrocartografia, sinastria e astrologia elettiva. Scelga la consulenza più adatta alla sua domanda.',bkB:'Prenoti una lettura →',
   un:'ASTROLOGA CERTIFICATA · CONSULENTE · DOCENTE · RICERCATRICE',q:'Un metodo appreso senza vederne la fonte resta soltanto memorizzazione.',
   hP:'PAGINE',pages:[['/it/chi-sono-alara-akkamis','Chi sono'],['/it/consulenze-astrologiche','Consulenze'],['/it/corsi-di-astrologia','Corsi'],['/it/contatti','Contatti']],
@@ -58,7 +60,7 @@ function strip(){
  var vt='';
  if(inV) vt=T.vocNow.replace('{t}',(sameDay(inV[1],now)?'':fmtD(inV[1])+' ')+fmtT(inV[1]));
  else if(nextV) vt=T.voc.replace('{t}',fmtD(nextV[0])+' '+fmtT(nextV[0])+'–'+(sameDay(nextV[1],nextV[0])?'':fmtD(nextV[1])+' ')+fmtT(nextV[1]));
- var el=document.createElement('div');el.className='aa-st';el.setAttribute('role','note');
+ var el=document.createElement('div');el.className='aa-st aa-st--i';el.setAttribute('role','note');
  el.innerHTML='<div class="aa-st__in"><span class="aa-st__k"><i aria-hidden="true"></i>'+T.k+'</span>'+
   (ms!==null?'<span><span aria-hidden="true" style="color:#b8923f">☽︎</span> '+T.moonIn.replace('{s}',T.signs[ms])+'</span>':'')+
   (vt?'<span class="aa-st__m">'+vt+'</span>':'')+
