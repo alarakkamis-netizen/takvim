@@ -1,0 +1,46 @@
+<!--aa-foot:start-->
+<style>
+body.aa-ft footer.sections>section:not(.aa-ft-s){display:none!important}
+.aa-ft-s{background:#221c1a;color:#e8dfcf;font-family:'DM Sans',system-ui,sans-serif;padding:72px 6vw 28px}
+.aa-ft-s *{box-sizing:border-box}
+.aa-ft-in{max-width:1280px;margin:0 auto}
+.aa-ft-g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px 48px;padding-bottom:44px;border-bottom:1px solid rgba(232,223,207,.16)}
+.aa-ft-nm{font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:34px;line-height:1;color:#fbf3ea}
+.aa-ft-un{font-size:11px;letter-spacing:.2em;color:#e3c88e;margin-top:10px}
+.aa-ft-q{font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:19px;line-height:1.5;color:#cfc4b8;margin:22px 0 0;max-width:380px}
+.aa-ft-h{font-size:11px;letter-spacing:.2em;color:#e3c88e;margin:0 0 14px}
+.aa-ft-s ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.aa-ft-s a{color:#e8dfcf!important;text-decoration:none!important;font-size:15px}
+.aa-ft-s a:hover{color:#fbf3ea!important;text-decoration:underline!important;text-underline-offset:4px;text-decoration-color:#b8923f!important}
+.aa-ft-ml{font-family:'EB Garamond',Georgia,serif;font-size:21px!important}
+.aa-ft-loc{font-size:14px;color:#b9b09f;margin-top:10px}
+.aa-ft-disc{font-size:12.5px;line-height:1.65;color:#a89c8d;max-width:900px;margin:28px 0 0}
+.aa-ft-bt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:24px;font-size:13px;color:#a89c8d}
+.aa-ft-bt a{font-size:13px!important;color:#cfc4b8!important}
+@media (max-width:900px){.aa-ft-g{grid-template-columns:repeat(2,minmax(0,1fr))}.aa-ft-g>div:first-child{grid-column:1/-1}}
+@media (max-width:520px){.aa-ft-g{grid-template-columns:1fr}.aa-ft-s{padding:56px 6vw 24px}}
+</style>
+<script>
+(function(){
+if(/^\/(en|it)(\/|$)/.test(location.pathname)) return;
+function run(){
+ var f=document.querySelector('footer.sections')||document.querySelector('footer');
+ if(!f||f.querySelector('.aa-ft-s')) return;
+ var disc='';
+ var db=f.querySelector('#block-yui_3_17_2_1_1785876167100_2996');
+ if(db){var cl=(db.querySelector('.sqs-html-content')||db).cloneNode(true);[].forEach.call(cl.querySelectorAll('style,script'),function(x){x.remove();});disc=cl.textContent.replace(/\s+/g,' ').trim();}
+ var s=document.createElement('section');s.className='aa-ft-s';s.setAttribute('aria-label','Site alt bilgisi');
+ s.innerHTML='<div class="aa-ft-in"><div class="aa-ft-g">'+
+  '<div><div class="aa-ft-nm">Alara Akkamış</div><div class="aa-ft-un">ASTROLOG · DANIŞMAN · EĞİTMEN · ARAŞTIRMACI</div><p class="aa-ft-q">Kaynağını görmeden öğrenilen bir yöntem, ezberden ibaret kalır.</p></div>'+
+  '<div><p class="aa-ft-h">SAYFALAR</p><ul><li><a href="/alara-akkamis-hakkimda">Hakkımda</a></li><li><a href="/calismaalanlari">Çalışma Alanları</a></li><li><a href="/astroloji-egitimleri">Eğitimler</a></li><li><a href="/haftalikgokyuzu">Yazılar</a></li><li><a href="/alara-akkamis-iletisim">İletişim</a></li></ul></div>'+
+  '<div><p class="aa-ft-h">ASTROLOJİ TAKVİMİ</p><ul><li><a href="/astroloji-takvimi">Gökyüzü Takvimi</a></li><li><a href="/2027-retrolari">2027 Retroları</a></li><li><a href="/ay-boslukta-takvimi">Ay Boşlukta Takvimi</a></li><li><a href="/yeni-ay-dolunay-ve-tutulmalar">Yeni Ay, Dolunay ve Tutulmalar</a></li></ul></div>'+
+  '<div><p class="aa-ft-h">İLETİŞİM</p><ul><li><a class="aa-ft-ml" href="mailto:alarakkamis@gmail.com">alarakkamis@gmail.com</a></li><li><a href="https://astrolojibulteni.substack.com" target="_blank" rel="noopener">Astroloji Bülteni (Substack)</a></li><li><a href="https://www.instagram.com/alaraakkamis/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@alaraakkamis" target="_blank" rel="noopener">YouTube</a></li></ul><p class="aa-ft-loc">Roma · İstanbul</p></div>'+
+  '</div>'+(disc?'<p class="aa-ft-disc">'+disc.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</p>':'')+
+  '<div class="aa-ft-bt"><span>© '+new Date().getFullYear()+' Alara Akkamış · Tüm hakları saklıdır.</span><span><a href="/gizlilik-politikasi">Gizlilik Politikası</a> · <a href="/yasal-bildirim">Yasal Bildirim</a></span></div></div>';
+ f.appendChild(s);
+ document.body.classList.add('aa-ft');
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+</script>
+<!--aa-foot:end-->
