@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrolari//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mars retrosu (Başak–Aslan)
+BEGIN:VEVENT
+UID:aa-mars-2027-st1@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270105T210000Z
+DTEND:20270114T205900Z
+SUMMARY:Mars durağan (retro öncesi)
+DESCRIPTION:Mars günde 3 dakikadan az hareket ediyor; retroya hazırlan
+ ıyor. Önemli girişimler ve kararlar için esnek pay bırakın.\n\nhtt
+ ps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars durağan (retro öncesi)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-2027-rx@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270110T125900Z
+DTEND:20270401T140800Z
+SUMMARY:Mars retrosu (Başak–Aslan)
+DESCRIPTION:Mars 10 Ocak 15:59'da Başak 10°26′'de retro hareketine ba
+ şlıyor\, 1 Nisan 17:08'de Aslan 20°56′'de direkt harekete dönüyor
+ .\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars retrosu (Başak–Aslan)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-2027-op@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270219T155000Z
+DTEND:20270219T162000Z
+SUMMARY:Güneş–Mars karşıtlığı
+DESCRIPTION:Mars Dünya'ya en yakın ve en parlak hâlinde (Başak 0°46
+ ′). Retronun ortası.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Güneş–Mars karşıtlığı
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-2027-le@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270221T141300Z
+DTEND:20270221T144300Z
+SUMMARY:Mars retro hareketle Aslan'a geçiyor
+DESCRIPTION:Gözden geçirme sırası kendimizi ortaya koyma\, görünür
+  olma ve yaratıcı girişimlere geçiyor.\n\nhttps://www.alaraakkamis.c
+ om/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars retro hareketle Aslan'a geçiyor
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-2027-st2@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270327T210000Z
+DTEND:20270405T205900Z
+SUMMARY:Mars durağan (direkt öncesi)
+DESCRIPTION:Mars yeniden ileri harekete dönmeye hazırlanıyor (1 Nisan 
+ 17:08).\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars durağan (direkt öncesi)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-2027-vi@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270514T144700Z
+DTEND:20270514T151700Z
+SUMMARY:Mars yeniden Başak'a geçiyor
+DESCRIPTION:Retroda yeniden ele alınan konular somut adımlara dönüşm
+ eye başlıyor.\n\nhttps://www.alaraakkamis.com/2027-retrolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars yeniden Başak'a geçiyor
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-2027-gb@alaraakkamis.com
+DTSTAMP:20261130T180000Z
+DTSTART:20270608T015800Z
+DTEND:20270608T022800Z
+SUMMARY:Mars gölge dönemi bitiyor
+DESCRIPTION:Mars retroya başladığı dereceyi (Başak 10°26′) geçiy
+ or; retro süreci tamamlanıyor.\n\nhttps://www.alaraakkamis.com/2027-re
+ trolari
+URL:https://www.alaraakkamis.com/2027-retrolari
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars gölge dönemi bitiyor
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
