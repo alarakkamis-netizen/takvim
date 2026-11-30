@@ -1,0 +1,30 @@
+<!--aa-past:start-->
+<style>
+.aa-past{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;background:#1d231c;color:#f1ede3;padding:16px 22px;margin:0 0 28px;font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.5}
+.aa-past b{font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:20px}
+.aa-past a{color:#e3c88e!important;text-underline-offset:5px;white-space:nowrap}
+</style>
+<script>
+(function(){
+if(!/^\/astroloji-egitimleri\/[^\/]+\/?$/.test(location.pathname)) return;
+function run(){
+ if(document.querySelector('.aa-past')) return;
+ var ds=document.querySelectorAll('time.event-date[datetime]'); if(!ds.length) return;
+ var end=ds[ds.length-1].getAttribute('datetime');
+ var MO={'temel-seviye-astroloji-egitimi-ocak-2024':'Ocak 2024'};
+ var slug=location.pathname.replace(/\/+$/,'').split('/').pop();
+ if(MO[slug]){
+  var md=document.querySelector('.eventitem-meta-date'); if(md) md.textContent=MO[slug];
+  [].forEach.call(document.querySelectorAll('.eventitem-meta-time,.eventitem-meta-export'),function(x){x.style.display='none';});
+ }
+ var now=new Date(); var today=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2);
+ if(!end||end>=today) return;
+ var t=document.querySelector('.eventitem-title'); if(!t) return;
+ var n=document.createElement('div'); n.className='aa-past'; n.setAttribute('role','note');
+ n.innerHTML='<span><b>Bu eğitim tamamlandı.</b><br>Güncel eğitimler ve yeni dönem tarihleri Eğitimler sayfasında.</span><a href="/astroloji-egitimleri">Güncel eğitimlere git →</a>';
+ t.parentNode.insertBefore(n,t);
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+</script>
+<!--aa-past:end-->
