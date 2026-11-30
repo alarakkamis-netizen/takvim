@@ -73,7 +73,7 @@ var css='\
 @supports (animation-timeline:view()){@keyframes aaEdRv{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}.aa-edu .step,.aa-edu .on{animation:aaEdRv linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}\
 @media (prefers-reduced-motion:reduce){.aa-edu .step,.aa-edu .on{animation:none!important}.aa-edu .ph img{transition:none}}\
 body.aa-edu-ready main section.page-section{display:none!important}\
-body.aa-edu-ready #header .header-background{background:#951414!important;opacity:1!important}';
+body.aa-edu-ready #header{background:#951414!important}';
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 var MON=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
