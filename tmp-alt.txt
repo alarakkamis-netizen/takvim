@@ -1,0 +1,40 @@
+<!--aa-alt:start-->
+<script>
+(function(){
+var L=/^\/en(\/|$)/.test(location.pathname)?'en':(/^\/it(\/|$)/.test(location.pathname)?'it':'tr');
+var BG={
+'oMtKAzbBunQ':{tr:'Işıklı bir dünya küresinin asılı olduğu tarihi kütüphane koridoru',en:'Historic library hall with an illuminated globe',it:'Storica sala di biblioteca con un globo illuminato'},
+'IMG_6948':{tr:'Eski gök haritalarının önünde bilgisayarda açık bir doğum haritası',en:'A birth chart on a laptop in front of antique star maps',it:'Un tema natale sul computer davanti a antiche mappe celesti'},
+'IMG_6950':{tr:'Tablette açık doğum haritası, efemeris sayfaları, kitaplar ve kahve fincanı',en:'A birth chart on a tablet with ephemeris pages, books and a coffee cup',it:'Un tema natale sul tablet con effemeridi, libri e una tazza di caffè'},
+'cASFKmMkJ6E':{tr:'Kütüphane rafında eski deri ciltli kitaplar',en:'Old leather-bound books on a library shelf',it:'Antichi libri rilegati in pelle su uno scaffale'},
+'USS2u1-98io':{tr:'Loş ışıkta masada açık duran eski bir kitap',en:'An old book lying open on a table in dim light',it:'Un vecchio libro aperto su un tavolo in penombra'},
+'zeH-ljawHtg':{tr:'Kütüphanede filozof büstleri ve kitap rafları',en:'Busts of philosophers among library bookshelves',it:'Busti di filosofi tra gli scaffali di una biblioteca'}};
+var NAME='Alara Akkamış';
+function fileOf(s){s=(s||'').split('?')[0].replace(/\/+$/,'');return decodeURIComponent(s.split('/').pop().replace(/\+/g,' '));}
+function meaningful(f){var b=f.replace(/\.[a-z0-9]+$/i,'').trim();if(!b||b.length<6)return '';if(/^(img|image|dsc|photo|unsplash|screenshot|kapaklar|untitled|\d)/i.test(b))return '';return b.replace(/[_-]+/g,' ').replace(/\s+/g,' ');}
+function run(){
+ var h1=document.querySelector('h1');var pageT=h1?h1.textContent.trim():document.title.split('|')[0].trim();
+ [].forEach.call(document.querySelectorAll('img'),function(i){
+  if((i.getAttribute('alt')||'').trim())return;
+  if(i.closest('[aria-hidden="true"]'))return;
+  var src=i.getAttribute('data-src')||i.getAttribute('src')||'';
+  if(/^data:/.test(src)||/9k=$/.test(src))return;
+  var a='';
+  if(i.classList.contains('author-avatar-image')) a=NAME;
+  else if(i.closest('.section-background')){for(var k in BG){if(src.indexOf(k)>=0){a=BG[k][L];break;}}}
+  else {
+   var w=i.closest('a.image-wrapper,a[href]');
+   var art=i.closest('article,.blog-item,.summary-item,.list-item');
+   var t=art&&art.querySelector('.blog-title,.summary-title,h1,h2,h3');
+   if(w&&t) a=t.textContent.trim();
+   if(!a) a=meaningful(fileOf(src));
+   if(!a&&i.closest('.blog-item-content,.sqs-layout,.blog-item-wrapper')) a=pageT;
+  }
+  if(a) i.setAttribute('alt',a);
+ });
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+window.addEventListener('load',run);
+})();
+</script>
+<!--aa-alt:end-->
