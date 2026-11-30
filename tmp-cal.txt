@@ -1,0 +1,64 @@
+<!--aa-cal:start-->
+<style>
+.aa-cl-intro{font-family:'EB Garamond',Georgia,serif!important;font-size:24px!important;line-height:1.5!important;color:#4f4641;max-width:860px;margin:0 0 36px!important}
+.aa-cl-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px 40px;margin:8px 0 44px;font-family:'DM Sans',system-ui,sans-serif;color:#221c1a}
+.aa-cl-c{position:relative;border-top:2px solid #221c1a;padding-top:18px;display:flex;flex-direction:column;gap:10px}
+.aa-cl-c::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:#b8923f;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.aa-cl-c:hover::before{width:100%}
+.aa-cl-n{font-family:'EB Garamond',Georgia,serif;font-size:34px;line-height:1;color:#951414}
+.aa-cl-c .aa-cl-t{font-family:'EB Garamond',Georgia,serif!important;font-weight:500!important;font-size:26px!important;line-height:1.2!important;margin:0!important}
+.aa-cl-c .aa-cl-t strong,.aa-cl-c .aa-cl-t b{font-weight:500!important}
+.aa-cl-c p:not(.aa-cl-t){font-size:15.5px!important;line-height:1.7!important;margin:0!important;color:#3a322e}
+.aa-cl-note{font-size:16px!important;line-height:1.75!important;max-width:860px}
+.aa-cl-disc{background:#fbf7f0;border:1px solid #e0d4c3;padding:18px 22px;margin-top:28px!important;font-size:13.5px!important;line-height:1.65!important;color:#6b5f57!important;max-width:860px}
+.aa-cl-disc+.aa-cl-disc{margin-top:0!important;border-top:0}
+@media (max-width:767px){.aa-cl-intro{font-size:20px!important}.aa-cl-c .aa-cl-t{font-size:23px!important}}
+@supports (animation-timeline:view()){@keyframes aaClRv{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}.aa-cl-c{animation:aaClRv linear both;animation-timeline:view();animation-range:entry 0% cover 20%}}
+@media (prefers-reduced-motion:reduce){.aa-cl-c{animation:none!important}.aa-cl-c::before{transition:none}}
+.aa-cl-rel{font-family:'DM Sans',system-ui,sans-serif;font-size:13.5px;color:#6b5f57;margin-top:2px}
+.aa-cl-rel a{color:#7a1010!important;text-underline-offset:4px}
+</style>
+<script>
+(function(){
+if(location.pathname.replace(/\/+$/,'')!=='/calismaalanlari') return;
+var RN=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+var SUB='https://astrolojibulteni.substack.com/p/';
+var REL=[[/Doğum Haritası/,'<a href="/astroloji-egitimleri">Temel Seviye Astroloji Eğitimi</a>'],
+[/Zamanlama/,'<a href="/astrolojik-gezegen-donguleri">Gezegen döngüleri yazıları</a> · <a href="/astroloji-takvimi">Gökyüzü Takvimi</a>'],
+[/Rektifikasyon/,'<a href="'+SUB+'dogum-saatinizden-emin-misiniz" target="_blank" rel="noopener">Doğum Saatinizden Emin Misiniz?</a>'],
+[/Coğrafi/,'<a href="/astroloji-egitimleri#yol">Coğrafi Astroloji uzmanlık sınıfı</a>'],
+[/Sinastri/,'<a href="/astroloji-egitimleri#devam">İlişkiler Astrolojisi Uzmanlık Eğitimi</a>'],
+[/Seçimsel/,'<a href="/astroloji-egitimleri#yol">Seçimsel Astroloji uzmanlık sınıfı</a>']];
+function run(){
+ if(document.querySelector('.aa-cl-g')) return;
+ var blk=document.querySelector('#block-37b21848bd9d06de86b6 .sqs-html-content');
+ if(!blk) return;
+ var ps=[].slice.call(blk.children);
+ var titles=ps.filter(function(p){return p.tagName==='P'&&/Nedir\?\s*$/.test(p.textContent.trim());});
+ if(titles.length<3) return;
+ var first=ps[0]; if(first&&titles.indexOf(first)<0) first.classList.add('aa-cl-intro');
+ var g=document.createElement('div'); g.className='aa-cl-g';
+ blk.insertBefore(g,titles[0]);
+ titles.forEach(function(t,i){
+  var c=document.createElement('div'); c.className='aa-cl-c';
+  var n=document.createElement('span'); n.className='aa-cl-n'; n.setAttribute('aria-hidden','true'); n.textContent=RN[i]||String(i+1);
+  c.appendChild(n);
+  var next=t.nextElementSibling;
+  t.classList.add('aa-cl-t'); c.appendChild(t);
+  while(next&&titles.indexOf(next)<0&&!/^Bu tekniklerin/.test(next.textContent.trim())&&!/^Sorumluluk/.test(next.textContent.trim())){var nn=next.nextElementSibling;c.appendChild(next);next=nn;}
+  var rl=REL.filter(function(r){return r[0].test(t.textContent);})[0];
+  if(rl){var d=document.createElement('div');d.className='aa-cl-rel';d.innerHTML='İlgili: '+rl[1];c.appendChild(d);}
+  g.appendChild(c);
+ });
+ try{var faq={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[].slice.call(g.querySelectorAll('.aa-cl-c')).map(function(c){var q=c.querySelector('.aa-cl-t').textContent.trim();var a=[].slice.call(c.querySelectorAll('p:not(.aa-cl-t)')).map(function(p){return p.textContent.trim();}).join(' ');return {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}};})};
+  var ld=document.createElement('script');ld.type='application/ld+json';ld.text=JSON.stringify(faq);document.head.appendChild(ld);}catch(e){}
+ [].slice.call(blk.children).forEach(function(p){
+  var tx=p.textContent.trim();
+  if(/^Bu tekniklerin/.test(tx)) p.classList.add('aa-cl-note');
+  if(/^Sorumluluk reddi/.test(tx)){p.classList.add('aa-cl-disc');var nx=p.nextElementSibling;if(nx&&nx.tagName==='P') nx.classList.add('aa-cl-disc');}
+ });
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+</script>
+<!--aa-cal:end-->

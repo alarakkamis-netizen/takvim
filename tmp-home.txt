@@ -1,0 +1,176 @@
+<!--aa-home:start-->
+<style>
+.aa-st{background:#f5eee2;color:#221c1a;font:12.5px/1.4 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;border-bottom:1px solid #e0d4c3;position:relative;z-index:5;pointer-events:auto}
+.aa-st *{pointer-events:auto}
+.aa-st__in{max-width:1280px;margin:0 auto;padding:9px 4vw;display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
+.aa-st__k{display:inline-flex;align-items:center;gap:8px;color:#7a1010;letter-spacing:.18em;font-size:11px;font-weight:600}
+.aa-st__k i{width:6px;height:6px;border-radius:50%;background:#b8923f;box-shadow:0 0 0 3px rgba(184,146,63,.2)}
+.aa-st__m{color:#6b5f57}
+.aa-st a{margin-left:auto;color:#7a1010!important;text-decoration:none!important;letter-spacing:.06em}
+.aa-st a:hover{text-decoration:underline!important}
+@media (max-width:767px){.aa-st__in{gap:2px 14px;padding:8px 6vw}.aa-st__x{display:none}.aa-st a{margin-left:0}}
+.aa-hm{font-family:'DM Sans',system-ui,sans-serif;color:#221c1a}
+.aa-hm *{box-sizing:border-box}
+.aa-hm h2,.aa-hm h3{font-family:'EB Garamond',Georgia,serif;font-weight:500;margin:0;letter-spacing:0}
+.aa-mo{position:relative;overflow:hidden;background:#1d231c;color:#f1ede3;padding:56px 6vw}
+.aa-mo__in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px 56px;align-items:center}
+.aa-mo__now{display:flex;align-items:center;gap:28px}
+.aa-mo__now svg{flex:none;width:140px;height:140px}
+.aa-mo__k{font-size:12px;letter-spacing:.2em;color:#e3c88e}
+.aa-mo__t{font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:34px;line-height:1.1;margin:6px 0}
+.aa-mo__s{font-size:15px;color:#cfc8b8}
+.aa-mo__q{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-top:1px solid rgba(241,237,227,.18);padding-top:18px}
+.aa-mo__q div{display:flex;flex-direction:column;gap:3px}
+.aa-mo__q b{font-weight:400;font-size:11px;letter-spacing:.16em;color:#e3c88e}
+.aa-mo__q span{font-family:'EB Garamond',Georgia,serif;font-size:20px}
+.aa-mo__q small{font-size:13px;color:#b9b09f}
+.aa-mo__q a{grid-column:1/-1;color:#e3c88e!important;font-size:14px;text-underline-offset:5px}
+@media (max-width:767px){.aa-mo__q{grid-template-columns:repeat(2,minmax(0,1fr))}.aa-mo__now svg{width:110px;height:110px}.aa-mo__t{font-size:28px}}
+.aa-sb{background:#fbf7f0;border-top:1px solid #e7ddd0;border-bottom:1px solid #e7ddd0;padding:80px 6vw 88px}
+.aa-sb__in{max-width:1280px;margin:0 auto}
+.aa-sb__hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #d8cbb6;padding-bottom:18px;margin-bottom:32px}
+.aa-sb__hd h2{font-size:44px}
+.aa-sb__hd h2::after{content:"";display:block;height:2px;width:96px;background:#b8923f;margin-top:12px}
+.aa-sb__hd a,.aa-sb__c a.aa-sb__l{color:#7a1010!important;font-size:15px;text-underline-offset:5px}
+.aa-sb__g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+.aa-sb__c{display:flex;flex-direction:column;gap:12px;border-top:2px solid #221c1a;padding-top:18px}
+.aa-sb__c .aa-ph{display:block;position:relative;overflow:hidden;aspect-ratio:16/10;background:#2a2420}
+.aa-sb__c .aa-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.aa-sb__c .aa-ph::after{content:"";position:absolute;inset:12px;border:1px solid rgba(241,208,142,0);transition:border-color .5s,inset .5s;pointer-events:none}
+.aa-sb__c:hover .aa-ph img{transform:scale(1.05)}
+.aa-sb__c:hover .aa-ph::after{border-color:rgba(241,208,142,.9);inset:16px}
+.aa-sb__kk{font-size:12px;letter-spacing:.16em;color:#7a1010}
+.aa-sb__c h3{font-size:27px;line-height:1.15}
+.aa-sb__c h3 a{color:inherit!important;text-decoration:none!important}
+.aa-sb__c p{margin:0;font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:18px;line-height:1.45;color:#4f4641}
+@media (max-width:767px){.aa-sb{padding:56px 6vw 64px}.aa-sb__hd h2{font-size:34px}}
+.user-items-list-item-container .list-item-media-inner{overflow:hidden;position:relative}
+.user-items-list-item-container .list-item-media-inner img{transition:transform .9s cubic-bezier(.2,.7,.2,1)!important}
+.user-items-list-item-container .list-item:hover .list-item-media-inner img{transform:scale(1.05)}
+.user-items-list-item-container .list-item-media-inner::after{content:"";position:absolute;inset:12px;border:1px solid rgba(241,208,142,0);transition:border-color .5s,inset .5s;pointer-events:none}
+.user-items-list-item-container .list-item:hover .list-item-media-inner::after{border-color:rgba(241,208,142,.9);inset:16px}
+@supports (animation-timeline:view()){
+@keyframes aaPx{from{transform:translateY(-5%) scale(1.12)}to{transform:translateY(5%) scale(1.12)}}
+section[data-section-id="69aec0b20d269d0271ec1769"] .section-background img{animation:aaPx linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+}
+@media (prefers-reduced-motion:reduce){section[data-section-id="69aec0b20d269d0271ec1769"] .section-background img{animation:none!important}.aa-sb__c .aa-ph img,.user-items-list-item-container .list-item-media-inner img{transition:none!important}}
+section[data-section-id="6ac76ac76beb8d78acb9584f"]{display:none!important}
+section[data-section-id="69b081e1a0aa5e2a6bf3e973"] .section-background{background:#1d231c!important}
+section[data-section-id="69b081e1a0aa5e2a6bf3e973"]{color:#f1ede3}
+section[data-section-id="69b081e1a0aa5e2a6bf3e973"] .newsletter-form-wrapper form{display:none!important}
+section[data-section-id="69b081e1a0aa5e2a6bf3e973"] .newsletter-form-header-title{font-family:'EB Garamond',Georgia,serif!important;font-weight:500!important;color:#f1ede3!important}
+section[data-section-id="69b081e1a0aa5e2a6bf3e973"] .newsletter-form-header-description,section[data-section-id="69b081e1a0aa5e2a6bf3e973"] .newsletter-form-header-description p{color:#d9dfd6!important}
+.aa-nl-if{display:block;width:100%;max-width:520px;height:150px;border:0;background:#fbf7f0;margin:24px auto 0}
+.aa-ring{position:absolute;border:1px solid #b8923f;border-radius:50%;pointer-events:none;transform:translate(14px,10px)}
+.aa-wk{grid-column:1/-1;border-top:1px solid rgba(241,237,227,.18);padding-top:22px;display:grid;grid-template-columns:180px minmax(0,1fr);gap:14px 32px;align-items:start}
+.aa-wk__h{font-size:12px;letter-spacing:.2em;color:#e3c88e;padding-top:4px}
+.aa-wk ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 28px}
+.aa-wk li{display:flex;flex-direction:column;gap:3px;border-left:1px solid rgba(227,200,142,.4);padding-left:14px}
+.aa-wk li small{font-size:12px;letter-spacing:.06em;color:#b9b09f}
+.aa-wk li span{font-family:'EB Garamond',Georgia,serif;font-size:19px;line-height:1.25;color:#f1ede3}
+.aa-wk a{grid-column:2;color:#e3c88e!important;font-size:14px;text-underline-offset:5px}
+@media (max-width:767px){.aa-wk{grid-template-columns:1fr}.aa-wk a{grid-column:1}}
+</style>
+<script>
+(function(){
+var D={"Q":[[1792339955,1,9],[1792987904,2,1],[1793564901,3,4],[1794207723,0,7],[1794916065,1,10],[1795532009,2,2],[1796105315,3,5],[1796777506,0,8],[1797486156,1,11],[1798075689,2,3],[1798657165,3,6],[1799353458,0,9],[1800045267,1,0],[1800620238,2,4],[1801220124,3,7],[1801929362,0,10],[1802591905,1,1],[1803165814,2,5],[1803791785,3,8],[1804498164,0,11],[1805127907,1,2],[1805712223,2,6],[1806368031,3,9],[1807055465,0,0],[1807656993,1,3],[1808260024,2,7],[1808943466,3,10],[1809601112,0,1],[1810183427,1,4],[1810810735,2,7],[1811512670,3,11],[1812138015,0,2],[1812711362,1,5],[1813365854,2,8],[1814072055,3,0],[1814670118,0,3],[1815244735,1,6],[1815925488,2,9],[1816620889,3,1],[1817201108,0,4],[1817787245,1,7],[1818487715,2,10],[1819160835,3,2],[1819734065,0,5],[1820341873,1,8],[1821049406,2,11],[1821694822,3,3],[1822271759,0,6],[1822909638,1,9],[1823608015,2,0],[1824226143,3,3],[1824816988,0,7],[1825487995,1,10],[1826162750,2,1],[1826758087,3,4],[1827372261,0,8],[1828070523,1,11],[1828714122,2,2],[1829293849,3,5],[1829938334,0,9]],"R":{"me":[[1792825968,1794585237],[1802194569,1804077126],[1812651319,1814729968],[1822919829,1824732643]],"ve":[[1791011751,1794616050]],"ma":[[1799585968,1806588498]],"ju":[[1797123396,1807582276]],"sa":[[1785095808,1796945462],[1817834756,1829616442]],"ur":[[1789064841,1802089768],[1820999373,1834012191]],"ne":[[1783421679,1797113842],[1815172862,1828861581]],"pl":[[1809780851,1823831546]]},"SH":[[1791097967,1792825968,1794585237,1796025237],[1800898568,1802194569,1804077126,1805819526],[1811304918,1812651319,1814729968,1815989968],[1821163028,1822919829,1824732643,1826100643]],"V":[[1793483975,1793506688,4],[1793664627,1793694462,5],[1793775447,1793889496,6],[1794057585,1794091194,7],[1794266712,1794299743,8],[1794482944,1794515232,9],[1794682532,1794734651,10],[1794925549,1794950364,11],[1795139168,1795153931,0],[1795333112,1795342178,1],[1795514948,1795518574,2],[1795670611,1795690266,3],[1795844410,1795864835,4],[1796033423,1796047955,5],[1796202643,1796241831,6],[1796424023,1796445300,7],[1796634454,1796655991,8],[1796850366,1796872116,9],[1796929940,1797091534,10],[1797287970,1797309335,11],[1797486158,1797518059,0],[1797698390,1797712179,1],[1797873973,1797892023,2],[1798045259,1798063099,3],[1798157359,1798233133,4],[1798389509,1798409569,5],[1798539456,1798597597,6],[1798774041,1798798550,7],[1798983181,1799009815,8],[1799198581,1799227030,9],[1799385065,1799446249,10],[1799632714,1799663745,11],[1799825536,1799874811,0],[1800045267,1800074624,1],[1800248250,1800261165,2],[1800406876,1800436859,3],[1800492323,1800607515,4],[1800747198,1800780295,5],[1800899761,1800961936,6],[1801122369,1801156870,7],[1801355767,1801365217,8],[1801573512,1801582376,9],[1801659157,1801801712,10],[1801964803,1802017900,11],[1802058752,1802227713,0],[1802382524,1802429066,1],[1802591906,1802620716,2],[1802789393,1802803103,3],[1802900948,1802979060,4],[1803139296,1803153542,5],[1803282813,1803332663,6],[1803513508,1803522254,7],[1803710108,1803725550,8],[1803917945,1803940528,9],[1804037841,1804159897,10],[1804341624,1804375523,11],[1804498166,1804582949,0],[1804741580,1804781770,1],[1804944761,1804973423,2],[1805143928,1805159438,3],[1805323910,1805341236,4],[1805472994,1805521012,5],[1805535216,1805702495,6],[1805875127,1805890693,7],[1806030248,1806090187,8],[1806237542,1806301977,9],[1806423155,1806520784,10],[1806672522,1806737102,11],[1806902505,1806943699,0],[1807082470,1807139375,1],[1807273330,1807327272,2],[1807459799,1807511510,3],[1807656996,1807694994,4],[1807854725,1807879159,5],[1808052984,1808065306,6],[1808210359,1808256033,7],[1808410357,1808455032,8],[1808621676,1808664713,9],[1808810345,1808882613,10],[1809066684,1809100335,11],[1809204430,1809308564,0],[1809482928,1809503559,1],[1809672507,1809687990,2],[1809856497,1809867548,3],[1810021526,1810047629,4],[1810229505,1810231530,5],[1810385276,1810420406,6],[1810565720,1810614792,7],[1810810738,1810816035,8],[1810976311,1811025755,9],[1811194185,1811243091,10],[1811456608,1811462102,11],[1811588602,1811673557,0],[1811833313,1811871180,1],[1812018180,1812055392,2],[1812199470,1812231533,3],[1812401713,1812406373,4],[1812554506,1812585627,5],[1812711365,1812772625,6],[1812936812,1812968232,7],[1813121147,1813172006,8],[1813365858,1813383325,9],[1813570616,1813600826,10],[1813791741,1813820448,11],[1814033291,1814034918,0],[1814228865,1814237180,1],[1814395299,1814424949,2],[1814587518,1814601501,3],[1814754947,1814773217,4],[1814933461,1814947012,5],[1815118108,1815128611,6],[1815317379,1815321278,7],[1815520126,1815525167,8],[1815723675,1815737941,9],[1815937576,1815956129,10],[1816168660,1816175646,11],[1816357666,1816391360,0],[1816587804,1816597671,1],[1816723686,1816790999,2],[1816958916,1816971890,3],[1817135639,1817144694,4],[1817303452,1817315821,5],[1817369167,1817492081,6],[1817665483,1817679157,7],[1817787247,1817879739,8],[1818076729,1818092062,9],[1818295065,1818310775,10],[1818514122,1818529899,11],[1818599525,1818744859,0],[1818947756,1818952365,1],[1819032158,1819149993,2],[1819322428,1819336842,3],[1819500363,1819514551,4],[1819680058,1819687424,5],[1819848524,1819861619,6],[1820027160,1820043839,7],[1820171148,1820239270,8],[1820428100,1820448703,9],[1820644954,1820666991,10],[1820863179,1820885931,11],[1821049408,1821099376,0],[1821282002,1821305114,1],[1821489191,1821503143,2],[1821670517,1821693729,3],[1821866613,1821877225,4],[1822031722,1822055286,5],[1822160911,1822231826,6],[1822386281,1822412722,7],[1822545740,1822604154,8],[1822791678,1822809558,9],[1822990861,1823026178,10],[1823220203,1823245293,11],[1823447038,1823458177,0],[1823625455,1823661410,1],[1823776575,1823856379,2],[1824025733,1824045888,3],[1824226146,1824231770,4],[1824377783,1824414824,5],[1824552781,1824596471,6],[1824740384,1824780166,7],[1824962411,1824971055,8],[1825126799,1825173636,9],[1825339449,1825387993,10],[1825582184,1825607337,11],[1825763487,1825821503,0],[1825974962,1826024267,1],[1826168811,1826216065,2],[1826358036,1826401166,3],[1826560651,1826584054,4],[1826758089,1826767509,5],[1826940399,1826952749,6],[1827140715,1827141011,7],[1827314503,1827334837,8],[1827500546,1827537501,9],[1827713838,1827750361,10],[1827906388,1827969598,11],[1828154382,1828186226,0],[1828333036,1828391737,1],[1828558672,1828583677,2],[1828742640,1828765442,3],[1828921328,1828942860,4],[1829120205,1829121404,5],[1829293851,1829304793,6],[1829437226,1829494828,7],[1829671895,1829692203,8],[1829877223,1829897449,9],[1830090526,1830110640,10],[1830264110,1830329567,11]],"E":[["as",1795110544,7,27.41,"su","ma",90],["in",1795332201,8,0,"su",0],["as",1795478851,8,1.71,"su","ne",120],["fm",1795532016,2,2.34],["as",1795627632,8,3.45,"su","pl",60],["as",1795646479,8,3.68,"su","ur",180],["in",1795649824,5,0,"ma",0],["as",1795867507,6,26.68,"ve","ju",60],["as",1795951556,2,3.53,"ur","pl",120],["as",1796018737,8,8.04,"su","sa",120],["as",1796367759,7,26.9,"me","ju",90],["in",1796371963,7,0,"ve",0],["as",1796412497,5,3.3,"ma","ur",90],["in",1796546000,8,0,"me",0],["as",1796638519,8,1.62,"me","ne",120],["as",1796725751,8,3.16,"me","ur",180],["as",1796758305,8,3.73,"me","pl",60],["nm",1796777511,8,16.95],["as",1796823633,8,4.88,"me","ma",90],["as",1796841451,7,3.75,"ve","pl",90],["sd",1796945462,0,7.93,"sa"],["as",1796995522,8,7.93,"me","sa",120],["as",1797066891,7,5.74,"ve","ma",60],["sd",1797113842,0,1.61,"ne"],["sr",1797123396,4,27.02,"ju"],["as",1797628880,8,26.97,"su","ju",120],["in",1797886215,9,0,"su",0],["as",1798025825,9,1.65,"su","ne",90],["as",1798048988,8,26.84,"me","ju",120],["fm",1798075696,3,2.23],["in",1798222949,9,0,"me",0],["as",1798314402,9,1.67,"me","ne",90],["as",1798586865,9,8.26,"su","sa",90],["as",1798674875,9,8.3,"me","sa",90],["as",1798718564,9,9.81,"su","ma",120],["as",1798759802,9,9.87,"me","ma",120],["as",1798823251,9,11.05,"su","me",0],["as",1798998934,7,26.26,"ve","ju",90],["in",1799312008,8,0,"ve",0],["nm",1799353465,9,17.3],["as",1799462672,8,1.83,"ve","ne",120],["as",1799482782,8,2.07,"ve","ur",180],["sr",1799585968,5,10.43,"ma"],["as",1799695565,8,4.68,"ve","pl",60],["in",1799820351,10,0,"me",0],["as",1799918925,10,1.92,"me","ne",60],["as",1799920924,10,1.95,"me","ur",120],["as",1800005436,2,1.93,"ur","ne",60],["as",1800049162,8,9.08,"ve","sa",120],["as",1800067717,10,4.82,"me","pl",0],["as",1800135460,8,10.17,"ve","ma",90],["as",1800295539,10,9.27,"me","sa",60],["in",1800430191,10,0,"su",0],["as",1800584337,10,1.82,"su","ur",120],["as",1800606571,10,2.08,"su","ne",60],["fm",1800620242,4,2.24],["as",1800743566,10,17.93,"me","ve",60],["as",1800864074,10,5.11,"su","pl",0],["as",1801067834,10,23.89,"me","ju",180],["as",1801188795,8,23.72,"ve","ju",120],["as",1801290939,10,10.13,"su","sa",60],["in",1801445139,11,0,"me",0],["as",1801570675,11,1.7,"me","ur",90],["in",1801665032,9,0,"ve",0],["as",1801848844,9,2.44,"ve","ne",90],["nm",1801929369,10,17.63],["se",1801929580,10,17.63,"annular"],["as",1801984485,11,5.46,"me","ma",180],["as",1802053757,9,5.18,"ve","ma",120],["sd",1802089768,2,1.68,"ur"],["as",1802106821,11,5.89,"me","ve",60],["sr",1802194569,11,5.98,"me"],["as",1802305730,10,22.04,"su","ju",180],["as",1802518812,9,11.42,"ve","sa",90],["as",1802799727,11,1.93,"me","ma",180],["as",1802817485,11,1.71,"me","ur",90],["as",1802845990,5,1.72,"ma","ur",90],["in",1802952933,10,0,"me",1],["as",1802968742,10,29.79,"su","me",0],["in",1802986409,11,0,"su",0],["as",1803052256,11,0.77,"su","ma",180],["as",1803136242,11,1.75,"su","ur",90],["le",1803165171,5,1.98,"penumbral"],["fm",1803165818,5,2.09],["in",1803219208,4,0,"ma",1],["in",1803882736,10,0,"ve",0],["as",1804021203,10,1.9,"ve","ur",120],["sd",1804077126,10,20.92,"me"],["as",1804123035,10,3.3,"ve","ne",60],["as",1804340838,10,6.31,"ve","pl",0],["nm",1804498170,11,17.58],["as",1804753870,10,23.8,"me","ma",180],["as",1804935692,10,14.53,"ve","sa",60],["as",1805198677,10,18.18,"ve","ju",180],["in",1805364115,11,0,"me",0],["as",1805472865,10,21.98,"ve","ma",180],["as",1805551814,11,2.37,"me","ur",90],["in",1805574283,0,0,"su",0],["fm",1805712229,6,1.59],["as",1805789175,0,2.47,"su","ur",60],["as",1805929954,0,4.08,"su","ne",0],["in",1806048991,11,0,"ve",0],["as",1806165059,0,6.78,"su","pl",60],["as",1806239876,11,2.66,"ve","ur",90],["sd",1806588498,4,20.93,"ma"],["as",1806757141,4,17.14,"ju","sa",120],["nm",1807055469,0,16.95],["as",1807064303,0,17.05,"su","ju",120],["as",1807118298,0,17.67,"su","sa",0],["in",1807226410,0,0,"me",0],["as",1807390453,0,3.23,"me","ur",60],["as",1807457124,0,21.52,"su","ma",120],["as",1807466051,0,4.75,"me","ne",0],["as",1807577609,0,7.03,"me","pl",60],["sd",1807582276,4,17.0,"ju"],["as",1808045293,0,17.04,"me","ju",120],["as",1808139792,0,19.15,"me","sa",0],["in",1808193425,0,0,"ve",0],["in",1808205458,1,0,"su",0],["fm",1808260031,7,0.62],["as",1808315187,0,23.16,"me","ma",120],["as",1808467681,0,3.85,"ve","ur",60],["as",1808564153,0,5.2,"ve","ne",0],["in",1808605087,1,0,"me",0],["as",1808702401,0,7.14,"ve","pl",60],["as",1808839480,1,7.15,"su","pl",90],["as",1808898395,1,7.15,"me","pl",90],["as",1808947314,1,8.36,"su","me",0],["as",1809318464,1,17.61,"me","ju",90],["as",1809454558,0,17.71,"ve","ju",120],["nm",1809601117,1,15.71],["as",1809715685,0,21.38,"ve","sa",0],["as",1809728483,1,27.65,"me","ma",90],["sr",1809780851,10,7.18,"pl"],["as",1809805063,1,17.99,"su","ju",90],["in",1809827865,2,0,"me",0],["as",1810039757,2,4.85,"me","ur",0],["as",1810080771,2,5.76,"me","ne",60],["as",1810145635,2,7.17,"me","pl",120],["in",1810306051,5,0,"ma",0],["in",1810328490,1,0,"ve",0],["as",1810338363,1,0.14,"ve","ma",120],["as",1810749268,2,18.98,"me","ju",60],["fm",1810810742,7,29.23],["as",1810836167,1,7.14,"ve","pl",90],["in",1810880295,2,0,"su",0],["as",1810999307,2,23.07,"me","sa",60],["as",1811286810,2,4.52,"su","ma",90],["as",1811398308,2,5.76,"su","ur",0],["as",1811434095,2,6.16,"su","ne",60],["as",1811517575,2,7.09,"su","pl",120],["in",1811523994,3,0,"me",0],["as",1811556845,5,5.87,"ma","ur",90],["as",1811774803,1,20.36,"ve","ju",90],["nm",1812138021,2,13.97],["as",1812276460,2,6.36,"ur","ne",60],["in",1812457952,2,0,"ve",0],["sr",1812651319,3,6.36,"me"],["as",1812879502,2,22.18,"su","ju",60],["as",1812916619,2,6.47,"ve","ne",60],["as",1812939519,2,6.8,"ve","ur",0],["as",1812945788,2,6.89,"ve","pl",120],["as",1813046888,2,6.87,"ur","pl",120],["as",1813180123,2,25.51,"su","sa",60],["fm",1813365860,8,27.56],["in",1813587050,3,0,"su",0],["as",1813732125,2,18.0,"ve","ma",90],["as",1813737575,3,1.66,"su","me",0],["in",1813994353,2,0,"me",1],["as",1814187038,3,6.62,"su","ne",90],["as",1814208245,2,24.73,"ve","ju",60],["as",1814226985,0,6.63,"ne","pl",60],["as",1814333152,2,26.5,"ve","sa",60],["as",1814433727,2,27.93,"me","ve",0],["in",1814580091,3,0,"ve",0],["nm",1814670124,3,11.96],["sd",1814729968,2,27.47,"me"],["as",1815049667,3,6.66,"ve","ne",90],["sr",1815172862,0,6.66,"ne"],["as",1815347749,4,27.17,"ju","sa",120],["in",1815400080,3,0,"me",0],["in",1815630027,6,0,"ma",0],["fm",1815925496,9,25.81],["le",1815926581,9,25.96,"penumbral"],["as",1816005957,3,6.63,"me","ne",90],["as",1816080534,3,27.52,"su","sa",90],["in",1816304681,4,0,"su",0],["as",1816528766,3,27.68,"ve","sa",90],["as",1816529050,6,6.04,"ma","pl",120],["in",1816577343,5,0,"ju",0],["as",1816608255,6,6.59,"ma","ne",180],["in",1816691458,4,0,"ve",0],["as",1816843651,4,5.96,"su","pl",180],["as",1816897409,4,6.55,"su","ne",120],["as",1816966770,6,9.06,"ma","ur",120],["as",1817104412,4,5.89,"ve","pl",180],["as",1817110069,3,27.82,"me","sa",90],["as",1817129892,4,9.13,"su","ur",60],["as",1817148760,4,6.52,"ve","ne",120],["nm",1817201113,4,9.92],["se",1817201200,4,9.92,"total"],["in",1817203943,4,0,"me",0],["as",1817337204,4,9.21,"ve","ur",60],["as",1817392558,4,12.04,"su","ma",60],["as",1817448291,4,5.8,"me","pl",180],["as",1817476519,4,6.47,"me","ne",120],["as",1817594547,4,9.31,"me","ur",60],["as",1817675274,4,14.04,"ve","ma",60],["sr",1817834756,0,27.88,"sa"],["as",1817840856,4,15.22,"me","ma",60],["as",1817965783,4,18.19,"me","ve",0],["as",1817982132,4,18.58,"su","me",0],["as",1818030051,4,19.11,"su","ve",0],["as",1818382034,4,27.85,"me","sa",120],["in",1818477801,5,0,"me",0],["le",1818486832,10,24.07,"penumbral"],["fm",1818487723,10,24.2],["as",1818637731,4,27.81,"ve","sa",120],["as",1818715595,5,5.23,"me","ju",0],["in",1818790964,5,0,"ve",0],["as",1818808824,4,27.77,"su","sa",120],["as",1818926063,5,9.71,"me","ur",90],["in",1819008860,5,0,"su",0],["as",1819249181,5,6.57,"ve","ju",0],["as",1819476257,5,9.82,"ve","ur",90],["as",1819524928,6,27.55,"ma","sa",180],["as",1819697370,5,7.69,"su","ju",0],["nm",1819734072,5,8.1],["in",1819849930,7,0,"ma",0],["as",1819893066,5,9.89,"su","ur",90],["in",1819971414,6,0,"me",0],["as",1820264142,6,5.12,"me","pl",120],["as",1820304704,6,5.81,"me","ne",180],["as",1820515118,7,5.07,"ma","pl",90],["as",1820553455,6,9.94,"me","ur",120],["as",1820594466,5,9.95,"ju","ur",90],["in",1820881483,6,0,"ve",0],["sr",1820999373,2,9.96,"ur"],["fm",1821049412,11,22.88],["as",1821226211,6,4.95,"ve","pl",120],["as",1821265528,6,5.52,"ve","ne",180],["as",1821400121,7,11.95,"ma","ju",60],["as",1821572940,6,9.94,"ve","ur",120],["in",1821679303,6,0,"su",0],["as",1821694460,6,26.26,"me","sa",180],["in",1822036181,7,0,"me",0],["as",1822106032,6,4.84,"su","pl",120],["as",1822141121,6,5.24,"su","ne",180],["nm",1822271766,6,6.72],["as",1822543854,6,9.82,"su","ur",120],["as",1822652964,6,25.47,"ve","sa",180],["as",1822782684,7,4.78,"me","pl",90],["sr",1822919829,7,4.93,"me"],["in",1822967944,7,0,"ve",0],["as",1823059566,7,4.77,"me","pl",90],["as",1823247137,7,4.02,"me","ve",0],["as",1823298740,7,4.76,"ve","pl",90],["fm",1823608019,0,21.98],["in",1823642036,8,0,"ma",0],["in",1823672187,6,0,"me",1],["as",1823697585,0,4.75,"ne","pl",60],["as",1823819734,6,24.41,"su","sa",180],["sd",1823831546,10,4.75,"pl"],["as",1823959839,6,26.02,"su","me",0],["as",1824093122,6,24.16,"me","sa",180],["as",1824197503,8,4.6,"ma","ne",120],["as",1824215635,8,4.75,"ma","pl",60],["as",1824267050,7,18.68,"ve","ju",60],["in",1824305572,7,0,"su",0],["as",1824719191,7,4.77,"su","pl",90],["sd",1824732643,6,19.31,"me"],["as",1824746789,8,9.2,"ma","ur",180],["nm",1824816995,7,5.9],["in",1825054472,8,0,"ve",0],["as",1825318498,6,23.07,"me","sa",180],["as",1825353448,8,4.3,"ve","ne",120],["as",1825390200,8,4.83,"ve","pl",60],["as",1825668545,8,8.82,"ve","ur",180],["in",1825806379,7,0,"me",0],["as",1826098705,7,4.91,"me","pl",90],["fm",1826162755,1,21.52],["as",1826258868,7,22.64,"su","ju",60],["as",1826283201,8,22.31,"ma","sa",120],["as",1826337986,8,22.78,"ma","ju",90],["as",1826592674,8,22.09,"ve","sa",120],["as",1826681701,8,23.37,"ve","ju",90],["in",1826889374,8,0,"su",0],["as",1827106529,8,29.46,"ve","ma",0],["in",1827143966,9,0,"ve",0],["as",1827163170,7,24.14,"me","ju",60],["in",1827167889,9,0,"ma",0],["as",1827227266,8,3.95,"su","ne",120],["as",1827327636,8,5.13,"su","pl",60],["nm",1827372266,8,5.65],["as",1827418224,9,3.93,"ve","ne",90],["in",1827483816,8,0,"me",0],["as",1827566516,8,7.93,"su","ur",180],["as",1827613431,9,3.91,"ma","ne",90],["as",1827697975,8,3.9,"me","ne",120],["as",1827770754,8,5.23,"me","pl",60],["as",1827909982,8,7.76,"me","ur",180],["as",1828563405,8,19.64,"su","me",0],["as",1828620721,9,21.14,"ve","sa",90],["as",1828645641,8,21.14,"me","sa",120],["as",1828689767,8,21.13,"su","sa",120],["fm",1828714130,2,21.41],["sd",1828861581,0,3.85,"ne"],["as",1828932325,8,26.36,"me","ju",90],["as",1828990348,9,26.42,"ve","ju",120],["in",1829131084,9,0,"me",0],["as",1829151726,8,26.56,"su","ju",90],["in",1829241613,10,0,"ve",0],["as",1829341334,9,3.86,"me","ne",90],["in",1829443329,9,0,"su",0],["as",1829513303,10,3.87,"ve","ne",60],["as",1829534444,9,21.02,"ma","sa",90],["sd",1829616442,0,21.02,"sa"],["as",1829645718,10,5.75,"ve","pl",0],["as",1829728094,10,6.92,"ve","ur",120],["as",1829772726,9,3.88,"su","ne",90],["nm",1829938340,9,5.84],["as",1830227548,9,27.28,"ma","ju",120],["as",1830268765,9,21.07,"me","sa",90],["sd",1834012191,2,5.93,"ur"]]};
+var path=location.pathname.replace(/\/+$/,'')||'/';
+if(/^\/(en|it)(\/|$)/.test(path)) return;
+if(document.body.classList.contains('sqs-edit-mode')) {}
+var SG=['Koç','Boğa','İkizler','Yengeç','Aslan','Başak','Terazi','Akrep','Yay','Oğlak','Kova','Balık'];
+var LOC=["Koç'ta","Boğa'da","İkizler'de","Yengeç'te","Aslan'da","Başak'ta","Terazi'de","Akrep'te","Yay'da","Oğlak'ta","Kova'da","Balık'ta"];
+var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+var PN={me:'Merkür',ve:'Venüs',ma:'Mars',ju:'Jüpiter',sa:'Satürn',ur:'Uranüs',ne:'Neptün',pl:'Plüton'};
+var IST=3*3600;
+function d(t){var x=new Date((t+IST)*1000);return {d:x.getUTCDate(),m:x.getUTCMonth(),y:x.getUTCFullYear(),h:('0'+x.getUTCHours()).slice(-2),mi:('0'+x.getUTCMinutes()).slice(-2)};}
+function hm(t){var a=d(t);return a.h+'.'+a.mi;}
+function dm(t){var a=d(t);return a.d+' '+AY[a.m];}
+var now=Math.floor(Date.now()/1000);
+// Moon sign from VOC ingress list
+var V=D.V,ms=null,inV=null,nextV=null;
+for(var i=0;i<V.length;i++){if(V[i][1]<=now) ms=V[i][2]; else {if(V[i][0]<=now) inV=V[i]; else if(!nextV) nextV=V[i]; if(!nextV&&inV&&V[i+1]) nextV=V[i+1]; break;}}
+if(ms===null&&V.length){ms=(V[0][2]+11)%12;}
+// retro now
+var rnow=[];for(var p in D.R){D.R[p].forEach(function(r){if(r[0]<=now&&now<r[1]&&rnow.indexOf(p)<0)rnow.push(p);});}
+var order=['me','ve','ma','ju','sa','ur','ne','pl'];rnow.sort(function(a,b){return order.indexOf(a)-order.indexOf(b);});
+var meS='';D.SH.forEach(function(s){if(s[0]<=now&&now<s[1])meS='Merkür retro öncesi gölgede';else if(s[2]<=now&&now<s[3])meS='Merkür retro sonrası gölgede';});
+// strip
+function strip(){
+ if(document.querySelector('.aa-st')) return;
+ var vt='';
+ if(inV) vt='Ay boşlukta: şu an, '+(d(inV[1]).d!==d(now).d?dm(inV[1])+' ':'')+hm(inV[1])+'’e kadar';
+ else if(nextV) vt='Ay boşlukta: '+dm(nextV[0])+' '+hm(nextV[0])+'–'+(d(nextV[1]).d!==d(nextV[0]).d?dm(nextV[1])+' ':'')+hm(nextV[1]);
+ var el=document.createElement('div');el.className='aa-st';el.setAttribute('role','note');
+ el.innerHTML='<div class="aa-st__in"><span class="aa-st__k"><i aria-hidden="true"></i>ŞU AN GÖKYÜZÜNDE</span>'+
+  (ms!==null?'<span><span aria-hidden="true" style="color:#b8923f">☽︎</span> Ay '+LOC[ms]+'</span>':'')+
+  (vt?'<span class="aa-st__m">'+vt+'</span>':'')+
+  '<span>'+(rnow.length?'Retroda: '+rnow.map(function(p){return PN[p];}).join(', '):'Retroda gezegen yok')+'</span>'+
+  (meS?'<span class="aa-st__m aa-st__x">'+meS+'</span>':'')+
+  '<a href="/astroloji-takvimi">Gökyüzü Takvimi →</a></div>';
+ var hd=document.querySelector('#header')||document.querySelector('header');
+ if(hd) hd.insertBefore(el,hd.firstChild); else document.body.insertBefore(el,document.body.firstChild);
+ setTimeout(function(){try{window.dispatchEvent(new Event('resize'));}catch(e){}},50);
+}
+strip();
+if(path!=='/'&&path!=='/home') return;
+// moon phase
+var Q=D.Q,qi=-1;for(var j=0;j<Q.length-1;j++){if(Q[j][0]<=now&&now<Q[j+1][0]){qi=j;break;}}
+if(qi<0) return;
+var e=(Q[qi][1]*90+90*(now-Q[qi][0])/(Q[qi+1][0]-Q[qi][0]))%360;
+var k=(1-Math.cos(e*Math.PI/180))/2;
+var PH=['Yeni Ay','Hilal','İlk Dördün','Büyüyen Ay','Dolunay','Küçülen Ay','Son Dördün','Balsamik Ay'];
+var ph=PH[Math.floor(e/45)%8];
+var cx=90,cy=90,r=62,rx=(r*Math.abs(1-2*k)).toFixed(1),wax=e<180,big=k>0.5;
+var lit=wax?('M90 28 A62 62 0 0 1 90 152 A'+rx+' 62 0 0 '+(big?1:0)+' 90 28 Z'):('M90 28 A62 62 0 0 0 90 152 A'+rx+' 62 0 0 '+(big?0:1)+' 90 28 Z');
+var QN=['YENİ AY','İLK DÖRDÜN','DOLUNAY','SON DÖRDÜN'];
+var nx=Q.filter(function(q){return q[0]>now;}).slice(0,4);
+var mo='<section class="aa-hm aa-mo" aria-label="Ay\'ın evresi"><div class="aa-mo__in"><div class="aa-mo__now">'+
+ '<svg viewBox="0 0 180 180" role="img" aria-label="'+ph+', yüzde '+Math.round(k*100)+' aydınlık"><defs><radialGradient id="aaMg" cx="50%" cy="50%" r="50%"><stop offset="60%" stop-color="#e3c88e" stop-opacity=".18"/><stop offset="100%" stop-color="#e3c88e" stop-opacity="0"/></radialGradient></defs><circle cx="90" cy="90" r="88" fill="url(#aaMg)"/><circle cx="90" cy="90" r="62" fill="#2d342b" stroke="rgba(227,200,142,.35)"/><path d="'+lit+'" fill="#efe2c4"/></svg>'+
+ '<div><div class="aa-mo__k">AY\'IN EVRESİ · '+dm(now).toLocaleUpperCase('tr-TR')+'</div><div class="aa-mo__t">'+ph+'</div><div class="aa-mo__s">%'+Math.round(k*100)+' aydınlık'+(ms!==null?' · Ay '+LOC[ms]:'')+'</div></div></div>'+
+ '<div class="aa-mo__q">'+nx.map(function(q){return '<div><b>'+QN[q[1]]+'</b><span>'+dm(q[0])+'</span><small>'+hm(q[0])+' · '+SG[q[2]]+'</small></div>';}).join('')+
+ '<a href="/yeni-ay-dolunay-ve-tutulmalar">Yeni Ay, Dolunay ve Tutulmalar yazıları →</a></div><!--WK--></div></section>';
+var PG={su:'Güneş',mo:'Ay',me:'Merkür',ve:'Venüs',ma:'Mars',ju:'Jüpiter',sa:'Satürn',ur:'Uranüs',ne:'Neptün',pl:'Plüton'};
+var ASP={0:'kavuşumu',60:'altmışlığı',90:'karesi',120:'üçgeni',180:'karşıtlığı'};
+var DAT=["Koç'a","Boğa'ya","İkizler'e","Yengeç'e","Aslan'a","Başak'a","Terazi'ye","Akrep'e","Yay'a","Oğlak'a","Kova'ya","Balık'a"];
+var ECL={annular:'Halkalı',total:'Tam',partial:'Parçalı',penumbral:'Yarı Gölge',hybrid:'Hibrit'};
+function dg(x){var g=Math.floor(x),m=Math.round((x-g)*60);if(m===60){g++;m=0;}return g+'°'+('0'+m).slice(-2)+'′';}
+function evl(e){var t=e[0],sg=SG[e[2]];
+ if(t==='nm') return 'Yeni Ay · '+sg+' '+dg(e[3]);
+ if(t==='fm') return 'Dolunay · '+sg+' '+dg(e[3]);
+ if(t==='se') return (ECL[e[4]]||'')+' Güneş Tutulması · '+sg+' '+dg(e[3]);
+ if(t==='le') return (ECL[e[4]]||'')+' Ay Tutulması · '+sg+' '+dg(e[3]);
+ if(t==='sr') return PG[e[4]]+' retrosu başlıyor · '+sg+' '+dg(e[3]);
+ if(t==='sd') return PG[e[4]]+' direkt hareketine dönüyor (retro bitişi) · '+sg+' '+dg(e[3]);
+ if(t==='in') return PG[e[4]]+' '+DAT[e[2]]+' geçiyor';
+ if(t==='as') return PG[e[4]]+'–'+PG[e[5]]+' '+(ASP[e[6]]||'açısı')+' · '+sg+' '+dg(e[3]);
+ return '';}
+var EV=(D.E||[]).filter(function(e){return e[1]>now;});
+var wk=EV.filter(function(e){return e[1]<now+7*86400;});
+if(wk.length<3) wk=EV.slice(0,4); else wk=wk.slice(0,4);
+var WD=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+function wdn(t){return WD[new Date((t+IST)*1000).getUTCDay()];}
+var wkh=wk.length?'<div class="aa-wk"><div class="aa-wk__h">BU HAFTA GÖKYÜZÜNDE<br><span style="letter-spacing:.08em;color:#b9b09f;font-size:11px">İstanbul saatiyle</span></div><ul>'+wk.map(function(e){return '<li><small>'+dm(e[1])+' '+wdn(e[1])+' · '+hm(e[1])+'</small><span>'+evl(e)+'</span></li>';}).join('')+'</ul><a href="/astroloji-takvimi">Tüm olaylar Gökyüzü Takvimi\'nde →</a></div>':'';
+var SB=[['https://substackcdn.com/image/fetch/w_800,h_500,c_fill,f_jpg,q_auto:good,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cbe8a06-491e-4b69-a75c-57b9d1c98f40_2146x1412.jpeg','MERKÜR RETROSU','Merkür Retrosu: Gerçekte Nedir, Ne Değildir?','Mitler, gerçekler, doğru bilinen yanlışlar…','https://astrolojibulteni.substack.com/p/merkur-retrosuna-dair-gercekler'],
+['https://images.unsplash.com/photo-1732173751999-7a94843708f7?fm=jpg&q=80&w=900','AY DÜĞÜMLERİ','Astrolojide Ay Düğümleri Nedir?','Kuzey ve Güney Ay Düğümü: ruhun yolculuğu, kader, gelişim ve değişim üzerine.','https://astrolojibulteni.substack.com/p/astrolojide-ay-dugumleri-nedir-kuzey'],
+['https://images.unsplash.com/photo-1470511067110-7262e88e114b?fm=jpg&q=80&w=900','REKTİFİKASYON','Doğum Saatinizden Emin Misiniz?','1 dakika bile astrolojik bir analizi değiştirebilir mi?','https://astrolojibulteni.substack.com/p/dogum-saatinizden-emin-misiniz']];
+var sb='<section class="aa-hm aa-sb" aria-label="Astroloji Bülteni\'nden"><div class="aa-sb__in"><div class="aa-sb__hd"><h2>Astroloji Bülteni\'nden</h2><a href="https://astrolojibulteni.substack.com" target="_blank" rel="noopener">Substack\'te tüm yazılar</a></div><div class="aa-sb__g">'+
+ SB.map(function(c){return '<article class="aa-sb__c"><a class="aa-ph" href="'+c[4]+'" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="'+c[0]+'" alt="" loading="lazy"></a><span class="aa-sb__kk">SUBSTACK · '+c[1]+'</span><h3><a href="'+c[4]+'" target="_blank" rel="noopener">'+c[2]+'</a></h3><p>'+c[3]+'</p><a class="aa-sb__l" href="'+c[4]+'" target="_blank" rel="noopener">Substack\'te okuyun →</a></article>';}).join('')+'</div></div></section>';
+function home(){
+ if(document.querySelector('.aa-mo')) return;
+ var hero=document.querySelector('section[data-section-id="69aec0b20d269d0271ec1769"]');
+ if(!hero) return;
+ hero.insertAdjacentHTML('afterend',mo.replace('<!--WK-->',wkh)+sb);
+ var nl=document.querySelector('section[data-section-id="69b081e1a0aa5e2a6bf3e973"] .newsletter-form-wrapper');
+ if(nl&&!document.querySelector('.aa-nl-if')) nl.insertAdjacentHTML('beforeend','<iframe class="aa-nl-if" src="https://astrolojibulteni.substack.com/embed" title="Astroloji Bülteni kayıt formu" loading="lazy" frameborder="0" scrolling="no"></iframe>');
+ var root=document.querySelector('section[data-section-id="66e9be14b13c062b36727fb9"] .sqs-block-image .fluid-image-component-root');
+ if(root&&!root.querySelector('.aa-ring')){
+  if(getComputedStyle(root).position==='static') root.style.position='relative';
+  var ring=document.createElement('div');ring.className='aa-ring';ring.setAttribute('aria-hidden','true');root.appendChild(ring);
+  var fit=function(){var r=root.getBoundingClientRect();if(!r.width)return;var s=Math.min(r.width,r.height)+8;ring.style.width=s+'px';ring.style.height=s+'px';ring.style.left=((r.width-s)/2)+'px';ring.style.top=((r.height-s)/2)+'px';};
+  fit();window.addEventListener('resize',fit);setTimeout(fit,800);setTimeout(fit,2500);
+ }
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',home); else home();
+})();
+</script>
+<!--aa-home:end-->
