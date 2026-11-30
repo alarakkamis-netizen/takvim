@@ -1,0 +1,61 @@
+<!--aa-rel:start-->
+<style>
+.aa-rl{margin:56px 0 8px;padding:28px 30px 26px;background:#fbf7f0;border:1px solid #e0d4c3;border-top:2px solid #951414;font-family:'DM Sans',system-ui,sans-serif;color:#221c1a}
+.aa-rl *{box-sizing:border-box}
+.aa-rl h2{margin:0 0 18px!important;font-family:'EB Garamond',Georgia,serif!important;font-weight:500!important;font-size:28px!important;line-height:1.2!important;letter-spacing:0!important;color:#221c1a!important}
+.aa-rl ul{list-style:none!important;margin:0!important;padding:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 28px}
+.aa-rl li{margin:0!important;padding:0 0 12px!important;border-bottom:1px solid #e7ddd0;list-style:none!important}
+.aa-rl li::before{display:none!important}
+.aa-rl a{display:block;color:#7a1010!important;text-decoration:none!important;font-family:'EB Garamond',Georgia,serif;font-size:20px;line-height:1.25}
+.aa-rl a:hover{text-decoration:underline!important;text-underline-offset:4px;text-decoration-color:#b8923f!important}
+.aa-rl small{display:block;margin-top:4px;font-size:13.5px;line-height:1.5;color:#6b5f57}
+@media (max-width:640px){.aa-rl{padding:22px 18px}.aa-rl h2{font-size:24px!important}}
+</style>
+<script>
+(function(){
+var m=location.pathname.replace(/\/+$/,'').match(/^\/(haftalikgokyuzu|astrolojik-bilgiler|astrolojik-gezegen-donguleri|yeni-ay-dolunay-ve-tutulmalar)\/([^\/]+)$/);
+if(!m||m[2]==='category'||m[2]==='tag') return;
+var col=m[1];
+var SUB='https://astrolojibulteni.substack.com';
+var P={
+ takvim:['/astroloji-takvimi','Gökyüzü Takvimi','Retrolar, tutulmalar, Yeni Ay ve Dolunaylar; güncel tarih ve saatlerle.'],
+ voc:['/ay-boslukta-takvimi','Ay Boşlukta Takvimi','Ay\'ın boşlukta olduğu saatler, İstanbul saatiyle.'],
+ retro:['/2027-retrolari','2027 Retroları','Merkür, Venüs ve Mars retrolarının tarihleri, gölge ve durağan günler.'],
+ sub:[SUB,'Astroloji Bülteni','Güncel haftalık ve aylık gökyüzü yorumları artık Substack\'te.'],
+ edu:['/astroloji-egitimleri','Astroloji Eğitimleri','Temel seviyeden uzmanlığa, klasik ve modern Batı astrolojisi.'],
+ tek:['/calismaalanlari','Astroloji Teknikleri','Doğum haritası, zamanlama, rektifikasyon, sinastri ve diğerleri.'],
+ dong:['/astrolojik-gezegen-donguleri','Gezegen Döngüleri','Satürn, Neptün, Plüton ve Ay Düğümleri\'nin uzun döngüleri.'],
+ nmfm:['/yeni-ay-dolunay-ve-tutulmalar','Yeni Ay, Dolunay ve Tutulmalar','Her Yeni Ay, Dolunay ve tutulma üzerine yazılar.'],
+ saros:['/astrolojik-bilgiler/saros-donguleri-ve-tutulmalar','Saros Döngüleri ve Tutulmalar','Tutulmalar neden yaklaşık 18 yılda bir tekrar eder?'],
+ dugum:[SUB+'/p/guney-ay-dugum-aslan-kuzey-ay-dugum','Güney Ay Düğüm Aslan – Kuzey Ay Düğüm Kova','1,5 yıllık yeni düğüm döneminin temaları.'],
+ saat:[SUB+'/p/dogum-saatinizden-emin-misiniz','Doğum Saatinizden Emin Misiniz?','Rektifikasyon ve doğum saatinin önemi.'],
+ bilgi:['/astrolojik-bilgiler','Astrolojik Bilgiler','Astrolojinin kavramları, teknikleri ve tarihi.']
+};
+var D={
+ 'haftalikgokyuzu':['takvim','sub','voc','retro'],
+ 'yeni-ay-dolunay-ve-tutulmalar':['takvim','sub','voc','nmfm'],
+ 'astrolojik-gezegen-donguleri':['takvim','retro','edu','sub'],
+ 'astrolojik-bilgiler':['edu','tek','bilgi','sub']
+};
+function run(){
+ if(document.querySelector('.aa-rl')) return;
+ var w=document.querySelector('.blog-item-content-wrapper'); if(!w) return;
+ var h=document.querySelector('h1'); var t=(h?h.textContent:'')+' ';
+ var pick=[];
+ function add(k){if(pick.indexOf(k)<0&&P[k]&&location.pathname.replace(/\/+$/,'')!==P[k][0])pick.push(k);}
+ if(/tutulma/i.test(t)){add('saros');add('nmfm');}
+ if(/düğüm/i.test(t)) add('dugum');
+ if(/satürn|neptün|plüton|uranüs|jüpiter/i.test(t)) add('dong');
+ if(/açı|harita/i.test(t)) add('tek');
+ if(/retro/i.test(t)) add('retro');
+ if(/babil|saros/i.test(t)) add('bilgi');
+ D[col].forEach(add);
+ pick=pick.slice(0,4);
+ var s=document.createElement('aside'); s.className='aa-rl'; s.setAttribute('aria-label','İlgili sayfalar');
+ s.innerHTML='<h2>Okumaya devam edin</h2><ul>'+pick.map(function(k){var p=P[k];var ext=/^https?:/.test(p[0]);return '<li><a href="'+p[0]+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+p[1]+(ext?' ↗':' →')+'</a><small>'+p[2]+'</small></li>';}).join('')+'</ul>';
+ w.appendChild(s);
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+</script>
+<!--aa-rel:end-->
