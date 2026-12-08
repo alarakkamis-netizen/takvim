@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mercurio retrogrado 1 (Pesci–Acquario)
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-1-gs@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270125T185700Z
+DTEND:20270125T192700Z
+SUMMARY:Inizia il periodo d'ombra di Mercurio (Pesci–Acquario)
+DESCRIPTION:Mercurio raggiunge per la prima volta il grado a cui tornerà d
+ urante la retrogradazione (Acquario 20°55′).\n\nhttps://www.alaraakkami
+ s.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inizia il periodo d'ombra di Mercurio (Pesci–Acquario)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-1-st@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270207T173600Z
+DTEND:20270209T173600Z
+SUMMARY:Mercurio stazionario (Pesci–Acquario)
+DESCRIPTION:I 2 giorni prima dell'inizio della retrogradazione. Lasci un ma
+ rgine per firme e decisioni importanti.\n\nhttps://www.alaraakkamis.com/it
+ /pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercurio stazionario (Pesci–Acquario)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-1-rx@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270209T173600Z
+DTEND:20270303T123200Z
+SUMMARY:Mercurio retrogrado (Pesci–Acquario)
+DESCRIPTION:Inizio della retrogradazione a Pesci 5°59′\, torna diretto (
+ fine della retrogradazione) a Acquario 20°55′.\n\nhttps://www.alaraakka
+ mis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercurio retrogrado (Pesci–Acquario)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-1-ge@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270323T145800Z
+DTEND:20270323T152800Z
+SUMMARY:Finisce il periodo d'ombra di Mercurio (Pesci–Acquario)
+DESCRIPTION:Mercurio attraversa di nuovo il grado in cui è iniziata la ret
+ rogradazione (Pesci 5°59′).\n\nhttps://www.alaraakkamis.com/it/pianeti-
+ retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finisce il periodo d'ombra di Mercurio (Pesci–Acquario)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

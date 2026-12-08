@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mercury retrograde 1 (Pisces–Aquarius)
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-1-gs@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270125T185700Z
+DTEND:20270125T192700Z
+SUMMARY:Mercury shadow period begins (Pisces–Aquarius)
+DESCRIPTION:Mercury reaches for the first time the degree it will return to
+  in the retrograde (Aquarius 20°55′).\n\nhttps://www.alaraakkamis.com/e
+ n/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury shadow period begins (Pisces–Aquarius)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-1-st@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270207T173600Z
+DTEND:20270209T173600Z
+SUMMARY:Mercury stationary (Pisces–Aquarius)
+DESCRIPTION:The 2 days before the retrograde begins. Leave some room for im
+ portant signatures and decisions.\n\nhttps://www.alaraakkamis.com/en/retro
+ grades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury stationary (Pisces–Aquarius)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-1-rx@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270209T173600Z
+DTEND:20270303T123200Z
+SUMMARY:Mercury retrograde (Pisces–Aquarius)
+DESCRIPTION:Retrograde begins at Pisces 5°59′\, stations direct (retrogr
+ ade ends) at Aquarius 20°55′.\n\nhttps://www.alaraakkamis.com/en/retrog
+ rades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury retrograde (Pisces–Aquarius)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-1-ge@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270323T145800Z
+DTEND:20270323T152800Z
+SUMMARY:Mercury shadow period ends (Pisces–Aquarius)
+DESCRIPTION:Mercury crosses again the degree where the retrograde began (Pi
+ sces 5°59′).\n\nhttps://www.alaraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury shadow period ends (Pisces–Aquarius)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

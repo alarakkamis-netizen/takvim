@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mercury retrograde 3 (Scorpio–Libra)
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-3-gs@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270917T072800Z
+DTEND:20270917T075800Z
+SUMMARY:Mercury shadow period begins (Scorpio–Libra)
+DESCRIPTION:Mercury reaches for the first time the degree it will return to
+  in the retrograde (Libra 19°19′).\n\nhttps://www.alaraakkamis.com/en/r
+ etrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury shadow period begins (Scorpio–Libra)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-3-st@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20271005T143700Z
+DTEND:20271007T143700Z
+SUMMARY:Mercury stationary (Scorpio–Libra)
+DESCRIPTION:The 2 days before the retrograde begins. Leave some room for im
+ portant signatures and decisions.\n\nhttps://www.alaraakkamis.com/en/retro
+ grades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury stationary (Scorpio–Libra)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-3-rx@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20271007T143700Z
+DTEND:20271028T141000Z
+SUMMARY:Mercury retrograde (Scorpio–Libra)
+DESCRIPTION:Retrograde begins at Scorpio 4°56′\, stations direct (retrog
+ rade ends) at Libra 19°19′.\n\nhttps://www.alaraakkamis.com/en/retrogra
+ des-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury retrograde (Scorpio–Libra)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-3-ge@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20271113T095400Z
+DTEND:20271113T102400Z
+SUMMARY:Mercury shadow period ends (Scorpio–Libra)
+DESCRIPTION:Mercury crosses again the degree where the retrograde began (Sc
+ orpio 4°56′).\n\nhttps://www.alaraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury shadow period ends (Scorpio–Libra)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

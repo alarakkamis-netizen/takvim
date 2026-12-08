@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mercury retrograde 2 (Cancer–Gemini)
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-2-gs@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270526T060300Z
+DTEND:20270526T063300Z
+SUMMARY:Mercury shadow period begins (Cancer–Gemini)
+DESCRIPTION:Mercury reaches for the first time the degree it will return to
+  in the retrograde (Gemini 27°28′).\n\nhttps://www.alaraakkamis.com/en/
+ retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury shadow period begins (Cancer–Gemini)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-2-st@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270608T181500Z
+DTEND:20270610T181500Z
+SUMMARY:Mercury stationary (Cancer–Gemini)
+DESCRIPTION:The 2 days before the retrograde begins. Leave some room for im
+ portant signatures and decisions.\n\nhttps://www.alaraakkamis.com/en/retro
+ grades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury stationary (Cancer–Gemini)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-2-rx@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270610T181500Z
+DTEND:20270704T193900Z
+SUMMARY:Mercury retrograde (Cancer–Gemini)
+DESCRIPTION:Retrograde begins at Cancer 6°22′\, stations direct (retrogr
+ ade ends) at Gemini 27°28′.\n\nhttps://www.alaraakkamis.com/en/retrogra
+ des-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury retrograde (Cancer–Gemini)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-en-2027-2-ge@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270719T084200Z
+DTEND:20270719T091200Z
+SUMMARY:Mercury shadow period ends (Cancer–Gemini)
+DESCRIPTION:Mercury crosses again the degree where the retrograde began (Ca
+ ncer 6°22′).\n\nhttps://www.alaraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercury shadow period ends (Cancer–Gemini)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mercurio retrogrado 2 (Cancro–Gemelli)
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-2-gs@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270526T060300Z
+DTEND:20270526T063300Z
+SUMMARY:Inizia il periodo d'ombra di Mercurio (Cancro–Gemelli)
+DESCRIPTION:Mercurio raggiunge per la prima volta il grado a cui tornerà d
+ urante la retrogradazione (Gemelli 27°28′).\n\nhttps://www.alaraakkamis
+ .com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inizia il periodo d'ombra di Mercurio (Cancro–Gemelli)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-2-st@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270608T181500Z
+DTEND:20270610T181500Z
+SUMMARY:Mercurio stazionario (Cancro–Gemelli)
+DESCRIPTION:I 2 giorni prima dell'inizio della retrogradazione. Lasci un ma
+ rgine per firme e decisioni importanti.\n\nhttps://www.alaraakkamis.com/it
+ /pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercurio stazionario (Cancro–Gemelli)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-2-rx@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270610T181500Z
+DTEND:20270704T193900Z
+SUMMARY:Mercurio retrogrado (Cancro–Gemelli)
+DESCRIPTION:Inizio della retrogradazione a Cancro 6°22′\, torna diretto 
+ (fine della retrogradazione) a Gemelli 27°28′.\n\nhttps://www.alaraakka
+ mis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercurio retrogrado (Cancro–Gemelli)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-2-ge@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270719T084200Z
+DTEND:20270719T091200Z
+SUMMARY:Finisce il periodo d'ombra di Mercurio (Cancro–Gemelli)
+DESCRIPTION:Mercurio attraversa di nuovo il grado in cui è iniziata la ret
+ rogradazione (Cancro 6°22′).\n\nhttps://www.alaraakkamis.com/it/pianeti
+ -retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finisce il periodo d'ombra di Mercurio (Cancro–Gemelli)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

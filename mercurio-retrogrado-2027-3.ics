@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mercurio retrogrado 3 (Scorpione–Bilancia)
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-3-gs@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20270917T072800Z
+DTEND:20270917T075800Z
+SUMMARY:Inizia il periodo d'ombra di Mercurio (Scorpione–Bilancia)
+DESCRIPTION:Mercurio raggiunge per la prima volta il grado a cui tornerà d
+ urante la retrogradazione (Bilancia 19°19′).\n\nhttps://www.alaraakkami
+ s.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inizia il periodo d'ombra di Mercurio (Scorpione–Bilancia)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-3-st@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20271005T143700Z
+DTEND:20271007T143700Z
+SUMMARY:Mercurio stazionario (Scorpione–Bilancia)
+DESCRIPTION:I 2 giorni prima dell'inizio della retrogradazione. Lasci un ma
+ rgine per firme e decisioni importanti.\n\nhttps://www.alaraakkamis.com/it
+ /pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercurio stazionario (Scorpione–Bilancia)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-3-rx@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20271007T143700Z
+DTEND:20271028T141000Z
+SUMMARY:Mercurio retrogrado (Scorpione–Bilancia)
+DESCRIPTION:Inizio della retrogradazione a Scorpione 4°56′\, torna diret
+ to (fine della retrogradazione) a Bilancia 19°19′.\n\nhttps://www.alara
+ akkamis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mercurio retrogrado (Scorpione–Bilancia)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mercury-it-2027-3-ge@alaraakkamis.com
+DTSTAMP:20261208T120000Z
+DTSTART:20271113T095400Z
+DTEND:20271113T102400Z
+SUMMARY:Finisce il periodo d'ombra di Mercurio (Scorpione–Bilancia)
+DESCRIPTION:Mercurio attraversa di nuovo il grado in cui è iniziata la ret
+ rogradazione (Scorpione 4°56′).\n\nhttps://www.alaraakkamis.com/it/pian
+ eti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Finisce il periodo d'ombra di Mercurio (Scorpione–Bilancia)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
