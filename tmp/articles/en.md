@@ -19,6 +19,9 @@ Saturn entered Pisces on 7 March 2023 and completed this cycle on 14 February 20
 **[What Did the 16-Year Pluto in Capricorn Cycle Teach Us?](/en/pluto-in-capricorn-2008-2024)**  
 Pluto entered Capricorn on 26 January 2008 and left it for good on 19 November 2024, after going back and forth between Capricorn and Aquarius in 2023–2024. Pluto is now in Aquarius and will stay there until 19 January 2044.
 
+**[The Lunar Nodes Cycle: North Node in Pisces – South Node in Virgo](/en/lunar-nodes-pisces-virgo-2025-2026)**  
+The North Node was in Pisces and the South Node in Virgo from 12 January 2025 to 27 July 2026. The effects of the eclipses on this axis continue until February 2027. Since 27 July 2026 the North Node has been in Aquarius and the South Node in Leo, until 26 March 2028.
+
 <h2 id="astrology-articles">Astrology Articles</h2>
 
 **[The Saros Cycle and Eclipses](/en/saros-cycle-and-eclipses)**  

@@ -19,6 +19,9 @@ Saturno è entrato in Pesci il 7 marzo 2023 e ha completato questo ciclo il 14 f
 **[Che cosa ci ha insegnato il ciclo di 16 anni di Plutone in Capricorno?](/it/plutone-in-capricorno-2008-2024)**  
 Plutone è entrato in Capricorno il 26 gennaio 2008 ed è uscito definitivamente dal Capricorno il 19 novembre 2024, dopo essere andato avanti e indietro tra Capricorno e Acquario nel 2023–2024. Plutone ora è in Acquario e vi resterà fino al 19 gennaio 2044.
 
+**[Il ciclo dei nodi lunari: Nodo Nord in Pesci – Nodo Sud in Vergine](/it/nodi-lunari-pesci-vergine-2025-2026)**  
+Dal 12 gennaio 2025 al 27 luglio 2026 il Nodo Nord è stato in Pesci e il Nodo Sud in Vergine. Gli effetti delle eclissi su questo asse continuano fino a febbraio 2027. Dal 27 luglio 2026 il Nodo Nord è in Acquario e il Nodo Sud in Leone, fino al 26 marzo 2028.
+
 <h2 id="articoli-di-astrologia">Articoli di astrologia</h2>
 
 **[Il ciclo di Saros e le eclissi](/it/ciclo-di-saros-ed-eclissi)**  
