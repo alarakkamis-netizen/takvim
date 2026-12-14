@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//2027 Retrogrades//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 Mars retrograde (Virgo–Leo)
+BEGIN:VEVENT
+UID:aa-mars-en-2027-st1@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270105T210000Z
+DTEND:20270114T205900Z
+SUMMARY:Mars stationary (before the retrograde)
+DESCRIPTION:Mars moves less than 3 minutes of arc a day as it prepares to t
+ urn retrograde. Leave some room for important initiatives and decisions.\n
+ \nhttps://www.alaraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars stationary (before the retrograde)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-en-2027-rx@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270110T125900Z
+DTEND:20270401T140800Z
+SUMMARY:Mars retrograde (Virgo–Leo)
+DESCRIPTION:Mars turns retrograde on 10 January at 10°26′ Virgo and stat
+ ions direct on 1 April at 20°56′ Leo (times in Istanbul time: 15:59 and
+  17:08).\n\nhttps://www.alaraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars retrograde (Virgo–Leo)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-en-2027-op@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270219T155000Z
+DTEND:20270219T162000Z
+SUMMARY:Sun–Mars opposition
+DESCRIPTION:Mars is at its closest to Earth and at its brightest (0°46′ 
+ Virgo). The middle of the retrograde.\n\nhttps://www.alaraakkamis.com/en/r
+ etrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sun–Mars opposition
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-en-2027-le@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270221T141300Z
+DTEND:20270221T144300Z
+SUMMARY:Mars moves back into Leo\, retrograde
+DESCRIPTION:The review turns to how we put ourselves forward\, our wish to 
+ be seen and our creative ventures.\n\nhttps://www.alaraakkamis.com/en/retr
+ ogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars moves back into Leo\, retrograde
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-en-2027-st2@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270327T210000Z
+DTEND:20270405T205900Z
+SUMMARY:Mars stationary (before turning direct)
+DESCRIPTION:Mars prepares to move forward again (1 April).\n\nhttps://www.a
+ laraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars stationary (before turning direct)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-en-2027-vi@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270514T144700Z
+DTEND:20270514T151700Z
+SUMMARY:Mars re-enters Virgo
+DESCRIPTION:The matters reviewed during the retrograde begin to turn into c
+ oncrete steps.\n\nhttps://www.alaraakkamis.com/en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars re-enters Virgo
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-en-2027-gb@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270608T015800Z
+DTEND:20270608T022800Z
+SUMMARY:Mars shadow period ends
+DESCRIPTION:Mars passes the degree where the retrograde began (10°26′ Vi
+ rgo)\; the retrograde process is complete.\n\nhttps://www.alaraakkamis.com
+ /en/retrogrades-2027
+URL:https://www.alaraakkamis.com/en/retrogrades-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars shadow period ends
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

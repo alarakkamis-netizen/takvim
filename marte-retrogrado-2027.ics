@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alaraakkamis.com//Retrogradi 2027//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marte retrogrado 2027 (Vergine–Leone)
+BEGIN:VEVENT
+UID:aa-mars-it-2027-st1@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270105T210000Z
+DTEND:20270114T205900Z
+SUMMARY:Marte in stazione (prima della retrogradazione)
+DESCRIPTION:Marte si muove meno di 3 minuti d'arco al giorno e si prepara a
+ lla retrogradazione. Lasci un margine flessibile per iniziative e decision
+ i importanti.\n\nhttps://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marte in stazione (prima della retrogradazione)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-it-2027-rx@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270110T125900Z
+DTEND:20270401T140800Z
+SUMMARY:Marte retrogrado (Vergine–Leone)
+DESCRIPTION:Marte diventa retrogrado il 10 gennaio a 10°26′ della Vergin
+ e e torna diretto il 1° aprile a 20°56′ del Leone (ora di Istanbul: 15
+ :59 e 17:08).\n\nhttps://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marte retrogrado (Vergine–Leone)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-it-2027-op@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270219T155000Z
+DTEND:20270219T162000Z
+SUMMARY:Opposizione Sole–Marte
+DESCRIPTION:Marte alla minima distanza dalla Terra e al massimo della lumin
+ osità (0°46′ della Vergine). Il centro della retrogradazione.\n\nhttps
+ ://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Opposizione Sole–Marte
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-it-2027-le@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270221T141300Z
+DTEND:20270221T144300Z
+SUMMARY:Marte retrogrado rientra in Leone
+DESCRIPTION:La revisione si sposta sul modo in cui ci presentiamo\, sul des
+ iderio di essere visti e sulle iniziative creative.\n\nhttps://www.alaraak
+ kamis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marte retrogrado rientra in Leone
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-it-2027-st2@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270327T210000Z
+DTEND:20270405T205900Z
+SUMMARY:Marte in stazione (prima del moto diretto)
+DESCRIPTION:Marte si prepara a riprendere il moto diretto (1° aprile).\n\n
+ https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marte in stazione (prima del moto diretto)
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-it-2027-vi@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270514T144700Z
+DTEND:20270514T151700Z
+SUMMARY:Marte rientra in Vergine
+DESCRIPTION:Le questioni riviste durante la retrogradazione iniziano a trad
+ ursi in passi concreti.\n\nhttps://www.alaraakkamis.com/it/pianeti-retrogr
+ adi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Marte rientra in Vergine
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa-mars-it-2027-gb@alaraakkamis.com
+DTSTAMP:20261214T190000Z
+DTSTART:20270608T015800Z
+DTEND:20270608T022800Z
+SUMMARY:Fine del periodo d'ombra di Marte
+DESCRIPTION:Marte supera il grado in cui era iniziata la retrogradazione (1
+ 0°26′ della Vergine)\; il processo si conclude.\n\nhttps://www.alaraakk
+ amis.com/it/pianeti-retrogradi-2027
+URL:https://www.alaraakkamis.com/it/pianeti-retrogradi-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fine del periodo d'ombra di Marte
+TRIGGER:-PT12H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
